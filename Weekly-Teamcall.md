@@ -1,4 +1,4 @@
-### Week 1: 10 NOVEMBER
+### Week 1: 10 November
 
 
 `The problem`
