@@ -1,5 +1,3 @@
-# Home Page
-
 ### The bachelorproef
 In the final year, we get the chance to do the undergraduate thesis. An assignment with an existing client to challenge us creatively and prepare us for the real world. A big challenge that lasts two months and at the end there is a jury of teachers and the client. 
 
