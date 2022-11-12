@@ -1,14 +1,46 @@
 #### Research product
-Here is an overview of the research on the product.
+We have done a lot of searching for what the product can do. The videos are a great help. It's all much clearer when you see what the features are. What was also interesting was the reviews. Online they were hard to find though, but the Wallmart and Bestbuy websites have a lot of reviews with pictures. This gave us really honest opinions. There are also many newspaper articles about the suitcase.
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Articles.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Reviews.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Videos.png)
+
 
 #### Research client
-Here is an overview of the research on the client.
+Samsonite is known for its premium products, but we wanted to dig a little deeper about the brand. Why do people buy Samsonite items over other brands. And what does the competition look like? We also read some papers on the Samsonite company and on traveller behaviour.
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Competition.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Papers.png)
 
 #### Research target audience
-Here is an overview of the research on the target audience.
+It is a bit difficult to figure out a target audience without having tried the case ourselves. We would also have preferred to ask some people questions beforehand. Together, we came to a conclusion that it is about people who travel often and need a good, durable and sturdy suitcase. So they can travel to their destination easily and without worries.
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Brainstorm_user.png)
+
 
 #### Interviews
-Here is an overview of the interviews.
+
+**Survey for clients who already bought the IBON suitcase**
+
+1. How old are you?
+2. How often do you travel?
+3. Why do you travel?
+4. On average, how long does your trip take?
+5. Which mode of transport do you use to travel to your destination?
+6. What elements do you find the most important about a suitcase?
+7. What was your first impressions of the suitcase?
+8. Why did you buy the Samsonite IBON?
+9. Where did you buy the IBON suitcase?
+10. Are you satisfied with your purchase?
+11. Why are/aren’t you satisfied?
+12. Does the suitcase come with any pros and cons?
+13. Is there something that can be made better?
+14. Did you have trouble adapting to the new locking system?
+15. If so, what were these troubles?
+
 
 #### Lo-Fi wireframes
 Here is an overview of the lo-fi wireframes.
