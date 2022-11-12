@@ -3,6 +3,8 @@
 
 **Brainstorm target audience**
 
+We thought about who would buy this case. Travellers who go on holiday often was an obvious choice. It is also necessary for the suitcase to be sturdy and durable for these travellers. They go by all kinds of means of transport by now. And it is also convenient that the suitcases are easy to use. 
+
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Brainstorm_user.png)
 
 **Brainstorm Concept**
