@@ -1,4 +1,4 @@
-### Problem Space definition
+### Problem space definition
 How can we show the benifits of the IBON suitcase in a clear way?
 
 ### First concept
