@@ -11,4 +11,4 @@ Here is an overview of Toggl.
 
 `Week 2`
 
-**Monday 14 - 20 November**
+**Monday 14 - Sunday 20 November**
