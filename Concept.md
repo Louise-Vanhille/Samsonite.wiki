@@ -1,5 +1,5 @@
 ### Problem space definition
-How can we show the benifits of the IBON suitcase in a clear way?
+How can we show the benefits of the IBON suitcase in a clear way?
 
 ### First concept
 An interactive storytelling user experience that lets you discover the benefits of the IBON collection.
