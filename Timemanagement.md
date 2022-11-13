@@ -9,6 +9,10 @@ Here is an overview of Toggl.
 
 **Monday 7 - Sunday 13 November**
 
+Louise
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/toggle/ToggleLW1.png)
+
 `Week 2`
 
 **Monday 14 - Sunday 20 November**
