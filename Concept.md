@@ -9,6 +9,8 @@ We want to give the customer a user experience that is interactive to show the c
 
 ### Concept story
 
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Concept-story.png)
+
 
 ### Ideas for moodboard/styleboard
 Here's some ideas for the moodboard/styleboard.
