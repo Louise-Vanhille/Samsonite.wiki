@@ -18,7 +18,7 @@ Samsonite is known for its premium products, but we wanted to dig a little deepe
 #### Research target audience
 It is a bit difficult to figure out a target audience without having tried the case ourselves. We would also have preferred to ask some people questions beforehand. Together, we came to a conclusion that it is about people who travel often and need a good, durable and sturdy suitcase. So they can travel to their destination easily and without worries.
 
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Brainstorm_user.png)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Brainstorm-user.png)
 
 
 #### Interviews
