@@ -41,6 +41,10 @@ It is a bit difficult to figure out a target audience without having tried the c
 14. Did you have trouble adapting to the new locking system?
 15. If so, what were these troubles?
 
+### Observation Samsonite store
+
+On Wednesday 16 November, I went inside the Samsonite shop. I pretended to be a customer. I was hoping the saleswoman was going to recommend the IBON, but it turned out later that it was sold out. The saleswoman in the shop knows a lot about the different cases and was able to answer my questions well. Unfortunately, I could not test out the suitcase as they were sold out. There were 3 in stock and the IBON model was at the centre of the shop. The case stands out well among the regular standard cases. The last case was bought by a lady who was very interested after the info given by the saleswoman. But mostly men buy the case because it looks like a toolbox. Indeed, it opens like such a chest. The cases sell well because of the explanation, but because it is not a standard case, many people hesitate. I was very happy to ask some questions, it was an informative visit.
+
 
 ### Lo-Fi wireframes
 Here is an overview of the lo-fi wireframes.
