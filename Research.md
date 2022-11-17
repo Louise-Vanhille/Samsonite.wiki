@@ -43,7 +43,12 @@ It is a bit difficult to figure out a target audience without having tried the c
 
 ### Observation Samsonite store
 
-On Wednesday 16 November, I went inside the Samsonite shop. I pretended to be a customer. I was hoping the saleswoman was going to recommend the IBON, but it turned out later that it was sold out. The saleswoman in the shop knows a lot about the different cases and was able to answer my questions well. Unfortunately, I could not test out the suitcase as they were sold out. There were 3 in stock and the IBON model was at the centre of the shop. The case stands out well among the regular standard cases. The last case was bought by a lady who was very interested after the info given by the saleswoman. But mostly men buy the case because it looks like a toolbox. Indeed, it opens like such a chest. The cases sell well because of the explanation, but because it is not a standard case, many people hesitate. I was very happy to ask some questions, it was an informative visit.
+On Wednesday 16 November, I went inside the Samsonite shop. I pretended to be a customer. I was hoping the saleswoman was going to recommend the IBON, but it turned out later that it was sold out. The saleswoman in the shop knows a lot about the different suitcases and was able to answer my questions well. Unfortunately, I could not test out the suitcase as they were sold out. There were 3 in stock and the IBON model was at the centre of the shop. The case stands out well among the regular standard suitcases. 
+The saleswoman told me the stories of who had bought the cases. 
+
+A couple went in and the man was very excited about the suitcase because it looked like a toolbox. He was able to persuade his wife to choose this suitcase. Another customer was a man travelling in his car and liked this suitcase because it reminded him of his work. Again, the analogy with the toolbox. This could be a good insight.
+
+She sold the last suitcase to a woman who was interested in it because it looked so strange. She was hesitant at first, but when she got the explanation about the functions, she got very excited. Especially the different handles stood out because the customer often suffers from back pain. The suitcases sell well because of the explanation, but because it is not a standard case, many people hesitate. I was very happy to ask some questions, it was an informative visit.
 
 
 ### Lo-Fi wireframes
