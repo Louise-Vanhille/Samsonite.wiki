@@ -23,6 +23,33 @@ There are several peaks during the year. Before the holidays are the busiest tim
 The suitcases are ecological, it is made from recycled bottles. What was also interesting was that there are promotions within Samsonite. You can then bring in your old suitcase and get a discount and a voucher. The company also has solar panels and is committed to being truly ecological by 2030. Now the suitcases are already 95% recycled, which is a lot anyway.
 
 
+
+**Week 2: 17 November**
+
+
+On 17 November, we had a meeting with Bess and Joeri from Samsonite along with the designer from the IBON. Here, we got to see the suitcase for the first time. Beforehand, we were allowed to explore the suitcase ourselves. 
+
+`First reactions`
+
+My first reaction is that the suitcase is big and sturdy. We had to take the suitcase one floor up and it was very handy that there are multiple handles. The lock was easy to open and close. 
+
+`The idea`
+
+ Then there was a presentation on the IBON. The idea actually originated from a prototype a student had made in 2010. It was a case that opens vertically. The two halves had shelves. It was like a wardrobe. But there was a problem, you had to fold your clothes all the way to get into the suitcase. So the starting point of the IBON was packing. The original name was Ergoline because they did a lot of research on ergonomic suitcases. With the IBON, they want people to change the way they travel. To think more about sustainable travel and thus make more conscious choices about sustainable behaviour. The world is always changing and Samsonite wants to change with it. 
+
+`Functionalities`
+
+The designer mentioned that the handles are very popular. You can also pull out the handles and the two handles on the top side to get it up easily. You can also work together by both people holding one handle. The wheels were also cited because there are plastic springs in the wheels to make them roll gently. The lock is also important. What's interesting is that the case is pre-closed. It closes automatically when you put it on. Then you just have to close them by turning the lock. The lock has gone through several quality tests and is very secure. The dividers are also very handy. At Samsonite, they call it flat packing. The pull handles don't get in the way like other suitcases. Compressing the clothes means fewer creases. The clothes are also not loose in the suitcase. 
+
+`Scenarios`
+
+In the powerpoint, all kinds of scenerarios were discussed. Putting the suitcase in the car, opening the suitcase in vertical and horizontal position, open luggage handling, putting the suitcase in an open closet. The slogan is also: pack fast, travel smart. 
+
+`Conclusion`
+
+We discussed our pitch deck at the end. They were very enthusiastic about our concept. When we could show more design, they understood the concept better. During the discussion, we learnt more about the design process and could already discover the suitcases for the first time. This inspired us to continue working on our project.
+
+
 ### Feedback coach
 
 **First meeting**
