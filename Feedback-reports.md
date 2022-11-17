@@ -32,9 +32,11 @@ On 17 November, we had a meeting with Bess and Joeri from Samsonite along with t
 `First reactions`
 
 _Louise_
+
 My first reaction is that the suitcase is big and sturdy. We had to take the suitcase one floor up and it was very handy that there are multiple handles. The lock was easy to open and close. 
 
 _Delphine_
+
 This is my first reaction. 
 
 `The idea`
