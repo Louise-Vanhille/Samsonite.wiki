@@ -71,7 +71,9 @@ It is a bit difficult to figure out a target audience without having tried the c
 26. How can we convince you to try a new product?
 27. If you are happy about a product, do you advertise this product? If yes, how do you do this?
 
-### Rapid Ethnography at Samsonite Store Bruges
+### Rapid Ethnography
+
+**Samsonite Store Bruges**
 
 On Wednesday 16 November, I went inside the Samsonite shop. I pretended to be a customer. I was hoping the saleswoman was going to recommend the IBON, but it turned out later that it was sold out. The saleswoman in the shop knows a lot about the different suitcases and was able to answer my questions well. Unfortunately, I could not test out the suitcase as they were sold out. There were 3 in stock and the IBON model was at the centre of the shop. The case stands out well among the regular standard suitcases. 
 The saleswoman told me the stories of who had bought the cases. 
@@ -80,7 +82,7 @@ A couple went in and the man was very excited about the suitcase because it look
 
 She sold the last suitcase to a woman who was interested in it because it looked so strange. She was hesitant at first, but when she got the explanation about the functions, she got very excited. Especially the different handles stood out because the customer often suffers from back pain. The suitcases sell well because of the explanation, but because it is not a standard case, many people hesitate. I was very happy to ask some questions, it was an informative visit.
 
-### Rapid Ethnography at Tims Kortrijk
+**Tims Kortrijk**
 On Friday 18 November,
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/observations/tims.png)
@@ -89,12 +91,12 @@ On Friday 18 November,
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/observations/tims_brochure2022.png)
 
-### Rapid Ethnography at A.S.Adventure Kortrijk
+**A.S.Adventure Kortrijk**
 On Friday 18 November,
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/observations/a.s.adventure.png)
 
-### Rapid Ethnography at Kevin Shoes Waregem
+**Kevin Shoes Waregem**
 On Friday 18 November,
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/observations/kevin_shoes.png)
