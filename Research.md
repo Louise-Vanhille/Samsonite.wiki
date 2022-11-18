@@ -83,6 +83,8 @@ She sold the last suitcase to a woman who was interested in it because it looked
 ### Rapid Ethnography at Tims Kortrijk
 On Friday 18 November,
 
+https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/observations/tims.png
+
 ### Rapid Ethnography at A.S.Adventure Kortrijk
 On Friday 18 November,
 
