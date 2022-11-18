@@ -83,6 +83,7 @@ A couple went in and the man was very excited about the suitcase because it look
 She sold the last suitcase to a woman who was interested in it because it looked so strange. She was hesitant at first, but when she got the explanation about the functions, she got very excited. Especially the different handles stood out because the customer often suffers from back pain. The suitcases sell well because of the explanation, but because it is not a standard case, many people hesitate. I was very happy to ask some questions, it was an informative visit.
 
 **Tims Kortrijk**
+
 On Friday 18 November,
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/observations/tims.png)
@@ -92,11 +93,13 @@ On Friday 18 November,
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/observations/tims_brochure2022.png)
 
 **A.S.Adventure Kortrijk**
+
 On Friday 18 November,
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/observations/a.s.adventure.png)
 
 **Kevin Shoes Waregem**
+
 On Friday 18 November,
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/observations/kevin_shoes.png)
