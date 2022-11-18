@@ -41,6 +41,36 @@ It is a bit difficult to figure out a target audience without having tried the c
 14. Did you have trouble adapting to the new locking system?
 15. If so, what were these troubles?
 
+**Survey for travellers who don't have the IBON suitcase**
+
+1. What is your age?
+2. What is your (student) job or what are you studying?
+3. Do you often travel and for what period is this?
+4. Do you choose to travel solo or in company of family or friends?
+5. What type of travel do you do?
+6. Which mode of transport do you use most often to reach your destination?
+7. Do you opt for ecological travel? If yes, how do you do that?
+8. What type of luggage you use during your travels?
+9. Do you own a suitcase? Did you buy this by yourself or did you get it as a gift?
+10. Between which price range do you spend on a suitcase?
+11. How do you start packing your luggage?
+12. Do you sort the stuff in your suitcase?
+13. Do you leave your belongings in the suitcase during a trip?
+14. What is always inside your travel suitcase?
+15. What do you expect from a suitcase that you use to travel?
+16. What elements do you find most important about a suitcase?
+17. Which element is the most important to you when you decide to buy a certain type of suitcase?
+18. Would you spend a larger budget on a suitcase that offers more quality?
+19. Where do you buy a suitcase? Why do you buy it there? (Be specific about the store or webshop name)
+20. How do you get to the decision to buy a suitcase and through which channels were you supported to make that decision? 
+21. What are the main advantages a suitcase should have?
+22. What disadvantages do suitcases have that would make you no longer want to use them?
+23. What do you know about the brand Samsonite?
+24. Would you consider buying a Samsonite suitcase? Why would you or why not?
+25. What is the most notable element of this suitcase and would you consider getting the suitcase? Why would you or why not? Watch the IBON luggage (https://www.samsonite.be/nl/ibon-spinner-76cm--off-white/134382-1627.html) for more information.
+26. How can we convince you to try a new product?
+27. If you are happy about a product, do you advertise this product? If yes, how do you do this?
+
 ### Rapid Ethnography at Samsonite Store Bruges
 
 On Wednesday 16 November, I went inside the Samsonite shop. I pretended to be a customer. I was hoping the saleswoman was going to recommend the IBON, but it turned out later that it was sold out. The saleswoman in the shop knows a lot about the different suitcases and was able to answer my questions well. Unfortunately, I could not test out the suitcase as they were sold out. There were 3 in stock and the IBON model was at the centre of the shop. The case stands out well among the regular standard suitcases. 
