@@ -85,6 +85,8 @@ On Friday 18 November,
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/observations/tims.png)
 
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/observations/tims_brochure2022.png)
+
 ### Rapid Ethnography at A.S.Adventure Kortrijk
 On Friday 18 November,
 
