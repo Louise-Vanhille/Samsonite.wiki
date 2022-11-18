@@ -85,13 +85,19 @@ On Friday 18 November,
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/observations/tims.png)
 
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/observations/tims_brochure2021.png)
+
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/observations/tims_brochure2022.png)
 
 ### Rapid Ethnography at A.S.Adventure Kortrijk
 On Friday 18 November,
 
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/observations/a.s.adventure.png)
+
 ### Rapid Ethnography at Kevin Shoes Waregem
 On Friday 18 November,
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/observations/kevin_shoes.png)
 
 ### Lo-Fi wireframes
 Here is an overview of the lo-fi wireframes.
