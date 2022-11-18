@@ -37,7 +37,7 @@ My first reaction is that the suitcase is big and sturdy. We had to take the sui
 
 _Delphine_
 
-This is my first reaction. 
+The reaction I had when I saw the Ibon suitcase for the very first time was a bit confused on how it would open, since it is not traditional to see the opening on the frontside of a luggage. But once you can play with the suitcase for the first time, you actually realise that it is very easy and that you will adapt to it in a short time. I was impressed by the faster way you can pack when using the Ibon suitcase. Also being able to choose which handle is best to carry the luggage around, makes you struggle less when going from point A to point B with the suitcase.
 
 `The idea`
 
@@ -66,7 +66,7 @@ Since our friends are peers, most of the people who filled it out are not direct
 
 One that we have the case we can start doing some tests. We can put clothes in an IBON and a standard suitcase. This way, we can compare the two suitcases and know more about how the functions are put together, discovering advantages and disadvantages. We can also let someone test the suitcase without explaining it to that person beforehand. This way, we can know his initial reaction and get an honest opinion about the suitcase. We can also discover which features are most important in a suitcase. What type of travellers would like to leave their clothes in their suitcase because they have to move around so much, these could be truck drivers, flight attendants, ...
 
-In the course of the week, we still need to finalise all kinds of features. We need to modify the survey to get more detailed information. And we also need to think about where we can put it online so we can reach the right audience. In the afternoon, we will also discuss the usp with the designer. And by the end of the week, we want to have a clear persona.
+In the course of the week, we still need to finalise all kinds of features. We need to modify the survey to get more detailed information. And we also need to think about where we can put it online so we can reach the right audience. In the afternoon, we will also discuss the usp with the designer. And by the middle of next week, we want to have a clear persona.
 
 ### Feedback students
 On 14 November we had to present our pitchdeck. A first idea before having a fleshed out concept. Here's some feedback from the students:
