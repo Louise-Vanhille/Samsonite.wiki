@@ -2,7 +2,8 @@
 Here is an overview of the brainstorm on the design.
 
 ### Moodboard/Styleboard
-Here is an overview of the moodboard/styleboard.
+
+**Design idea 1**
 
 ### Design sketches
 Here is an overview of the sketches.
