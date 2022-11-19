@@ -3,7 +3,7 @@ Here is an overview of the brainstorm on the design.
 
 ### Moodboard/Styleboard
 
-**Design idea 1**
+**Style exploration 1**
 
 Moodboard
 
@@ -11,7 +11,7 @@ Moodboard
 
 Styleboard
 
-**Design idea 2**
+**Style exploration 2**
 
 Moodboard
 
