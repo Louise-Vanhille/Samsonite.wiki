@@ -104,5 +104,48 @@ On Friday 18 November,
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/observations/kevin_shoes.png)
 
+### User tests
+
+`Questions`
+
+We would like to ask some people for their initial opinions on the case. We would also like to know what they think of the features. It is a suitcase that does not look like a standard suitcase. This might make them more critical or curious. In user testing, there are three types of questions. Before, during and after the demonstration. During the demonstration, they will open the case themselves, pack it and use the dividers. Afterwards, they can use the handles and see how the case rolls. At the end, we want to know if they will buy and recommend the suitcase. It will be interesting to see how people experience the suitcase. 
+
+_Before testing_
+
+1. How old are you?
+2. What gender are you?
+3. How often do you travel?
+4. On average, for how long do you travel?
+5. What transportation do you use during your travels?
+6. Have you ever bought a suitcase? What made you buy the suitcase? 
+7. Any functions you find important?
+8. Do you know Samsonite?
+
+_During testing_
+
+9. What is your first impression of the suitcase?
+10. Do you like the design?
+11. Try packing the clothes that are on the table. Is it easier with the compartments? Why (not)?
+12. Try using the different handles. Is it easier to carry? Why (not)?
+13. Do you like the size? Should it be bigger/smaller? Why (not)?
+
+_After testing_
+
+14. What do you think of the suitcase? 
+15. Do you like the functions?
+16. What do you think of the lock in the front? 
+17. Do you miss the zippers?
+18. Would you buy this suitcase? Why (not)?
+19. Would you recommend it to anyone? Why (not)?
+20. The price is 320 euros. Do you think it is worth the price?
+
+`Thematic analysis`
+
+Here comes the thematic analysis.
+
+`Conclusion`
+
+Here comes the conclusion.
+
 ### Lo-Fi wireframes
 Here is an overview of the lo-fi wireframes.
