@@ -5,6 +5,8 @@ Here is an overview of the brainstorm on the design.
 
 **Design idea 1**
 
+**Design idea 2**
+
 ### Design sketches
 Here is an overview of the sketches.
 
