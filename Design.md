@@ -11,6 +11,8 @@ Moodboard
 
 Styleboard
 
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/styleboard/Styleboard1.png)
+
 **Style exploration 2**
 
 Moodboard
@@ -18,6 +20,8 @@ Moodboard
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/moodboard/Moodboard2.png)
 
 Styleboard
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/styleboard/Styleboard2.png)
 
 ### Design sketches
 Here is an overview of the sketches.
