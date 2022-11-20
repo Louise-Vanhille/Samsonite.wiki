@@ -27,6 +27,8 @@ Louise
 
 Delphine
 
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/toggle/Toggl_Week2_DW.png)
+
 `Week 3`
 
 **Monday 21 - Sunday 27 November**
