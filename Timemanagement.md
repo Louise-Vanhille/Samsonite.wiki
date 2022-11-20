@@ -20,3 +20,13 @@ Delphine
 `Week 2`
 
 **Monday 14 - Sunday 20 November**
+
+Louise
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/toggle/TogglLV_W2.png)
+
+Delphine
+
+`Week 3`
+
+**Monday 21 - Sunday 27 November**
