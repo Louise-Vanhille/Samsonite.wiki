@@ -104,6 +104,14 @@ On Friday 18 November,
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/observations/kevin_shoes.png)
 
+**Multi Bazar Izegem and Pittem**
+
+On Sunday 20 November, I went to both Multi Bazars in West Flanders. There, they have some IBON suitcases in stock. In Izegem, I talked to a saleswoman responsible for the cases and someone from the office who knew more about how many were sold. In Pittem I also talked to 2 employees who were in the area. Here the person in charge was not present. 
+
+Both shops have problems selling the IBON. Not many of them have been sold yet. The problem is that the suitcase is not a standard suitcase. People also choose according to their target price and that is usually among the cheaper suitcases. The saleswoman did inform  me that Samsonite is popular and known for their quality. The problem is also that there is not much space to test the suitcase. In the Multi Bazar in Izegem, the suitcase was open on a table, but still, people were doubtful about its features. In Pittem, the shop has been renovated and, as a result, there is very little space to test the suitcase. I also asked the opinions of what they thought of the suitcase. But I noticed that no one is really interested. But after I explained a bit, they were positive about it. Our concept would definitely help give the suitcase more attention and still convince people to test it in the shop.
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/observations/)
+
 ### User tests
 
 `Questions`
