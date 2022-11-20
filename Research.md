@@ -82,6 +82,8 @@ A couple went in and the man was very excited about the suitcase because it look
 
 She sold the last suitcase to a woman who was interested in it because it looked so strange. She was hesitant at first, but when she got the explanation about the functions, she got very excited. Especially the different handles stood out because the customer often suffers from back pain. The suitcases sell well because of the explanation, but because it is not a standard case, many people hesitate. I was very happy to ask some questions, it was an informative visit.
 
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/observations/Samsonite_store.jpeg)
+
 **Tims Kortrijk**
 
 On Friday 18 November,
