@@ -50,4 +50,30 @@ So our concept is an interactive storytelling user experience that lets you disc
 
 ### Pitch
 
+On 22 November, we had the opportunity to present our pitch. We could already show what we had all done for the research. And what all we had learned from it. With our design choices, we could already explain our concept.  
 
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/pitchdeck/Slide10.jpg)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/project%20pitch/Slide%202.jpg)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/project%20pitch/Slide%203.jpg)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/project%20pitch/Slide%204.jpg)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/project%20pitch/Slide%205.jpg)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/project%20pitch/Slide%206.jpg)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/project%20pitch/Slide%207.jpg)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/project%20pitch/Slide%208.jpg)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/project%20pitch/Slide%209.jpg)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/project%20pitch/Slide%2010.jpg)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/project%20pitch/Slide%2011.jpg)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/project%20pitch/Slide%2012.jpg)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/project%20pitch/Slide%2013.jpg)
