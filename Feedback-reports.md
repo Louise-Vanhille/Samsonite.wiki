@@ -68,6 +68,14 @@ One that we have the case we can start doing some tests. We can put clothes in a
 
 In the course of the week, we still need to finalise all kinds of features. We need to modify the survey to get more detailed information. And we also need to think about where we can put it online so we can reach the right audience. In the afternoon, we will also discuss the usp with the designer. And by the middle of next week, we want to have a clear persona.
 
+**Project pitch**
+
+On 22 November, we had the opportunity to present our pitch. We could already show what we had all done for the research. And what all we had learned from it. With our design choices, we could explain our concept. We received feedback from our coach and Thomas, a student who also has Samsonite as their client. 
+
+We got good feedback and criticism. This helps us further strengthen and expand our concept. Our coach asked us what our campaign will look like. This we still need to brainstorm about. Will this be on- and offline or one of the two. Thomas said our design looks more like a configurator. We need to be even more creative with our storytelling. We need to explore how to put our target audience into the story. Our coach also gave us tips to make us think about how we are going to tackle the ux. Our target audience is a bit older and may not be familiar with all the gadgets. She also gave us a good idea to choose different personas where their clothes can be in the suitcase. Also to work out the handles visually to show the benefits. Reviews are also interesting to add during the interaction. And also to use an indicator. 
+
+We also got some tips for our pitch. For example, to show more data, we have numbers, we should show them too. Data visualisation is very important. What we still need to do is to discuss with Samsonite whether it is financially feasible. And also looking at how similar companies run their campaigns. At the end, we got to see a video of Dove's campaign. Here they use deepfakes to show their goal. They show hard facts on the screen. This is a good example of what a case movie looks like. It does show a certain attitude. This inspires us to make something so cool too.
+
 ### Feedback students
 On 14 November we had to present our pitchdeck. A first idea before having a fleshed out concept. Here's some feedback from the students:
 
