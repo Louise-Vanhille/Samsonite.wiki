@@ -48,3 +48,6 @@ Before coming up with the concept, we looked at three pillars. The product, the 
 
 So our concept is an interactive storytelling user experience that lets you discover the benefits of the IBON collection. We want to give the customer a user experience that is interactive to show the case's functions in an interesting and clear way without a static picture or boring product video. There is a storytelling element present so can tell the story of the suitcase. At the moment, on the Samsonite’s website, it is not so clear why this is the suitcase of the future. We would love to work on that.
 
+### Pitch
+
+
