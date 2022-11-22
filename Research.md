@@ -174,5 +174,20 @@ Here comes the thematic analysis.
 
 Here comes the conclusion.
 
+### Personas
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/research/Personas.png)
+
+### Empathy maps
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/research/EmpathyMaps.png)
+
+
+### User journeys
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/research/UserJourneys.png)
+
+
+
 ### Lo-Fi wireframes
 Here is an overview of the lo-fi wireframes.
