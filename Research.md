@@ -187,7 +187,9 @@ Here comes the conclusion.
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/research/UserJourneys.png)
 
+### Insights
 
-
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/research/Insights%20(1).png)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/research/Insights%20(2).png)
 ### Lo-Fi wireframes
 Here is an overview of the lo-fi wireframes.
