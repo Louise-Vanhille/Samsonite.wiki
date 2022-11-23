@@ -200,11 +200,60 @@ _After testing_
 
 `Thematic analysis`
 
-Here comes the thematic analysis.
+_Surveys_
 
-`Conclusion`
+* The packing system feels natural.
+* Easy to adapt to the new lock system.
+* Using your suitcase as a moving closet.
+* On- and offline reviews influence prospective buyers.
 
-Here comes the conclusion.
+Among the people who have already tested the suitcase found the packing system convenient and innovative. It is easy and has a natural feel to it. It is kind of like a wardrobe and that is what it looks like. By attaching the dividers and pushing them down, you make the suitcase compact and your clothes are protected and clean. People hesitate about the lock at the front, but that’s not necessary at all. It is easy to learn and you get used to it quickly. This makes you forget how irritating zippers are with regular suitcases. Among those who have not yet tested the IBON, we wanted to ask some general questions. What struck us is that 72% use their suitcase as a wardrobe during their trip. That's almost 3/4 of people where they leave their clothes in the suitcase. This is a benefit for the IBON that complements the concept for a portable wardrobe. Also, people find it important to do some research in advance before making a purchase. In doing so, they look for online reviews or ask friends and family what they think about it. When satisfied with a product, they themselves are then much more inclined to share their experience on social media.
+
+Survey 1: People who bought the suitcase
+
+We had a survey sent out to people who have already bought an IBON. We haven't had much response, unfortunately, but we are glad that some people answered anyway so we can get some more insights. The responses are from people who are a bit older and are more the target audience. They also tend to travel for holidays, mostly for a few days. Each person has chosen to go by car. They find the storage functions most important in a suitcase. The first encounter with the suitcase was very positive. They were very excited to try it out. Most of them bought the suitcase in the shop. They are satisfied with the product. The suitcase is innovative and easy to use. It makes packing easier. What is a missed opportunity is that the suitcase cannot really be opened vertically. The idea is interesting, but in practice with a full suitcase, it is a bit more difficult. Everyone was enthusiastic about the lock system. It is convenient. The handles are a feature that makes the suitcase more ergonomic. The answers are mer positive than negative. Someone commented that it is sometimes difficult to carry. But most find the suitcase more comfortable this way. No one also had difficulties adjusting to the new lock. This is very positive, it just takes some getting used to the fact that it looks different. The advantages are that it is easy to open and close. Overall, the new packing system is liked. Someone even said that this packing system feels very natural. The advantage of the dividers is that everything is so compact. We also asked them to give the suitcase one to five stars. The average is 4.33 so definitely good reviews. They would definitely recommend the suitcase to other people and would consider buying it again when they need new ones. We see that the features of the suitcase get good ratings. And it is clear that the practical inside is the selling point for the suitcase.
+
+Survey 2: People who haven't bought the suitcase
+
+We put our surveys online on travel forums and Facebook groups. We got a lot of responses. As of now, the ages of the people are in a younger age range. Generally, they travel once a year for a week. Most travel with family and friends. City trips, sun holidays and personal trips are the most popular. Over half of them use planes to go to their destination. Unfortunately, most do not choose to travel ecologically, often due to their budget. But if the opportunity is there, they will take it. More than half use a large suitcase. Most have bought it themselves. The average price range when buying a suitcase is a bit lower than Samsonite. In general, people start by making a checklist of the things that need to go in the suitcase. So most prepare their packing. Almost everyone sorts their things in the suitcase and what is still remarkable is that there are very many people who leave their clothes in the suitcase. What people expect from a suitcase is that it is convenient to use, that it is sturdy, that it rolls well and that it can hold a lot. Most important of all are the wheels and storage options. They find quality decisive when buying a suitcase. They would also spend more money on it. They buy the suitcase online and offline from a well-known shop and also definitely hunt for bargains. When buying a suitcase, most pay attention to reviews. This could be online, but the opinions of friends or family also influence their purchase. It was noticeable when mentioning the disadvantages that almost everyone mentioned that the wheels break first. Most are familiar with Samsonite and some have also bought a suitcase. They know their reputation, others find the brand too pricey. A video was also provided by the IBON. Most are enthusiastic about the design, others are somewhat doubtful and would like to see it in real life before they would consider buying it. To get people to test something new, most think it is a good idea to test the product for a period of time. It is also notable that when someone is satisfied with a product they are quick to share it with friends and family and on social media.
+
+_Observations_
+
+* Place in the shop
+* Looks different than other cases
+* Explaining the suitcase
+* Why buy it?
+* Who buys it?
+
+The observations revealed an important problem. There is not always enough space to open the suitcase and test it. This is a missed opportunity. At one shop that did lay them open, there was no interest in buying them. No information was seen, so people are very confused. This is their first encounter with an interesting suitcase. It can never be positive like this. It is an advantage and disadvantage that the IBON does not look like a standard case. This deters people, but it also works up curiosity. This is something we can act out on with our concept. What we also noticed is that everyone who doubted the design of the suitcase is much more enthusiastic after some explanation. It is not possible to place someone at every shop, this is where our concept can help. It is also important to know why these people buy the suitcase. The suitcase is convenient and ergonomic, but the price influences many people.
+
+_User testing_
+
+Before testing
+
+* 4 woman and 3 man
+* Short trips
+* Mostly car
+* Suitcases should be easy to handle
+
+The testers are a mix of men and women of different ages. They mostly do short trips by car. As a result, they are more critical about the size and whether the suitcase is easy to carry. It should be sturdy and convenient. It must be able to take a beating. 
+
+During testing
+
+* First impression → big and a lot of handles
+* Easier to pack
+* Handles are useful
+* Smaller options wanted
+
+The first thing most noticed was the size and quantity of handles. Since most do short trips, they don't carry such a big suitcase. The handles also stand out. Normally, there are two. One on top and one on the side. This suitcase has two on top and one on both sides. There is also a handle that you can pull out to continue rolling. After packing, everyone finds it convenient because of the compartments of this suitcase. After packing, it's time to test all the handles. Although some are a little doubtful about the number of handles. They still find it convenient that there are so many options. What could be an opportunity for Samsonite is a smaller version of the suitcase. This could be more convenient for shorter trips.
+
+After testing
+
+* Amazing functions
+* Recommending the suitcase
+* Is it worth the price?
+
+After testing, it became clear that the functionalities of the suitcase are fantastic. It is much more interesting that people can discover and test the suitcase themselves. The testers recommend the suitcase to those who travel often. We also asked them if the suitcase is worth the price. The conclusion is that Samsonite is a well-known brand that sells durable and sturdy suitcases. The features are also very interesting and convenient, which is an added value. They think the suitcase is worth the price for people who will use it often. It is a good investment.
 
 ### Personas
 
