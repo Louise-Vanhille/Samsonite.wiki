@@ -217,6 +217,16 @@ Survey 2: People who haven't bought the suitcase
 
 We put our surveys online on travel forums and Facebook groups. We got a lot of responses. As of now, the ages of the people are in a younger age range. Generally, they travel once a year for a week. Most travel with family and friends. City trips, sun holidays and personal trips are the most popular. Over half of them use planes to go to their destination. Unfortunately, most do not choose to travel ecologically, often due to their budget. But if the opportunity is there, they will take it. More than half use a large suitcase. Most have bought it themselves. The average price range when buying a suitcase is a bit lower than Samsonite. In general, people start by making a checklist of the things that need to go in the suitcase. So most prepare their packing. Almost everyone sorts their things in the suitcase and what is still remarkable is that there are very many people who leave their clothes in the suitcase. What people expect from a suitcase is that it is convenient to use, that it is sturdy, that it rolls well and that it can hold a lot. Most important of all are the wheels and storage options. They find quality decisive when buying a suitcase. They would also spend more money on it. They buy the suitcase online and offline from a well-known shop and also definitely hunt for bargains. When buying a suitcase, most pay attention to reviews. This could be online, but the opinions of friends or family also influence their purchase. It was noticeable when mentioning the disadvantages that almost everyone mentioned that the wheels break first. Most are familiar with Samsonite and some have also bought a suitcase. They know their reputation, others find the brand too pricey. A video was also provided by the IBON. Most are enthusiastic about the design, others are somewhat doubtful and would like to see it in real life before they would consider buying it. To get people to test something new, most think it is a good idea to test the product for a period of time. It is also notable that when someone is satisfied with a product they are quick to share it with friends and family and on social media.
 
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/research/ThematicAnalysisSurveys1.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/research/ThematicAnalysisSurveys2.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/research/ThematicAnalysisSurveys3.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/research/ThematicAnalysisSurveys4.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/research/ThematicAnalysisSurveys5.png)
+
 _Observations_
 
 * Place in the shop
@@ -226,6 +236,8 @@ _Observations_
 * Who buys it?
 
 The observations revealed an important problem. There is not always enough space to open the suitcase and test it. This is a missed opportunity. At one shop that did lay them open, there was no interest in buying them. No information was seen, so people are very confused. This is their first encounter with an interesting suitcase. It can never be positive like this. It is an advantage and disadvantage that the IBON does not look like a standard case. This deters people, but it also works up curiosity. This is something we can act out on with our concept. What we also noticed is that everyone who doubted the design of the suitcase is much more enthusiastic after some explanation. It is not possible to place someone at every shop, this is where our concept can help. It is also important to know why these people buy the suitcase. The suitcase is convenient and ergonomic, but the price influences many people.
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/research/ThematicAnalysisObservations.png)
 
 _User testing_
 
@@ -254,6 +266,8 @@ After testing
 * Is it worth the price?
 
 After testing, it became clear that the functionalities of the suitcase are fantastic. It is much more interesting that people can discover and test the suitcase themselves. The testers recommend the suitcase to those who travel often. We also asked them if the suitcase is worth the price. The conclusion is that Samsonite is a well-known brand that sells durable and sturdy suitcases. The features are also very interesting and convenient, which is an added value. They think the suitcase is worth the price for people who will use it often. It is a good investment.
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/research/ThematicAnalysisUserTests.png)
 
 ### Personas
 
