@@ -55,6 +55,14 @@ In the powerpoint, all kinds of scenerarios were discussed. Putting the suitcase
 
 We discussed our pitch deck at the end. They were very enthusiastic about our concept. When we could show more design, they understood the concept better. During the discussion, we learnt more about the design process and could already discover the suitcases for the first time. This inspired us to continue working on our project.
 
+**Week 3: 24 November**
+
+On 24 November, we had an online conversation via Teams. We discussed the pitch that took place on 22 November. And how far along we are with the project.
+
+We discussed the the pitch and the feedback we received on it. More storytelling needs to be provided in the screens. And it also needs to be a bit more personal. Here, the idea was very interesting for different types of people. Joeri and Bess were also very positive that we will implement different chapters and an indicator. They were also surprised when we said that 75% of people leave their clothes in the suitcase. This came from our survey. We also want to add reviews and quotes to make the suitcase more appealing. They thought this was a very good idea. We then showed the style board, personas, insights and observations. Also good news for our surveys. They are going to forward these to their colleagues and put them on social media. 
+
+Their feedback was positive. They indicated that the person can get to the info quickly and that it is not too complex. What was also important to know is whether it is feasible to use tablets in the shop. And they said it is possible. We also talked about their campaigns. They all have different slogans. But there is no campaign for the IBON. We will try our best to work on this. Later we can brainstorm some more on how to go about it. What they also noticed is that on Facebook, the IBON's video gets the most views, so there is interest.
+
 
 ### Feedback coach
 
