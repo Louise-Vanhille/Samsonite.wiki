@@ -34,6 +34,7 @@ Delphine
 **Monday 21 - Sunday 27 November**
 
 Louise
+
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/toggle/TogglLV_W3.png)
 
 Delphine
@@ -41,3 +42,7 @@ Delphine
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/toggle/Toggl_Week3_DW.png)
 
 **Monday 28 - Sunday 4 December**
+
+Louise
+
+Delphine
