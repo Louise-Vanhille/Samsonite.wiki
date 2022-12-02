@@ -163,6 +163,14 @@ Both shops have problems selling the IBON. The problem is that the suitcase is n
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/observations/MultiBazar.png)
 
+**Tims Sint-Niklaas**
+
+On Thursday the 1st of December I went to Tims Sint-Niklaas for a rapid ethnography. The first thing I did at the store was searching the Ibon suitcases. As before my visit, I saw on their website that they had all 3 different colors available. I was able to find one Ibon suitcase, it was displayed together with all other types of Samsonite suitcases. At this Tims they have a smaller range of Samsonite suitcases compared to their location in Kortrijk. I took a pic of how the black Ibon suitcase is displayed to show you how it looks. During this short visit I was not able to talk with a shop assistant, but it was good to see that they have a black Ibon available in this store.
+
+During this day I also visited Inno Sint-Niklaas and A.S.Adventure Sint-Niklaas as these are aswel stores where they should have the Ibon collection available. Sadly both these stores didn't have any Ibon suitcase displayed in their store, due to my limited time, I did not search for store assistants to discus this. It can be possible that they had the suitcase in stock before and that it is sold out at the moment or it can be that they never had this suitcase in their Samsonite range in the Sint- Niklaas locations.
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/observations/TimsSintNiklaas.png)
+
 ### User tests
 
 `Questions`
