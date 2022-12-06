@@ -63,6 +63,13 @@ We discussed the the pitch and the feedback we received on it. More storytelling
 
 Their feedback was positive. They indicated that the person can get to the info quickly and that it is not too complex. What was also important to know is whether it is feasible to use tablets in the shop. And they said it is possible. We also talked about their campaigns. They all have different slogans. But there is no campaign for the IBON. We will try our best to work on this. Later we can brainstorm some more on how to go about it. What they also noticed is that on Facebook, the IBON's video gets the most views, so there is interest.
 
+**Week 5: 6 December**
+
+During the video call, we went over our prototype. They were very enthusiastic and thought it was worked out well. We are still a bit hesitant about how we will tackle the quotes. They gave us some tips for this. It's good that we have reviews, but how can we make it seem that people really said this. The examples of using the name (fictional), age and frequent traveller is a good start. Will it be a review or explanation of the feature? Could this possibly be a voiceover as well? We are still thinking about how to add music and sound and this could be a nice extra.
+
+They also felt it was more interesting for the user if the indicator is more complete. That the chapters can be seen fixed or on hover. We can explore this further. The number of the chapter should not be there, this way the user is freer to choose what they are going to explore. The word ibon attached is good, it's not in your face, the name sticks well. The size and weight don't need to be there. They did have a cool idea of making a silhouette of a person so the size can be better estimated. 
+
+With the model, the material is a bit complicated, it would be better to list an advantage. The packing weight would also be better listed again at the packing section. During the week, we are also going to get videos. These will be more professional than the ones we have made now. We also had a good idea to incorporate the quotes in them so that they stand together with the topic.
 
 ### Feedback coach
 
