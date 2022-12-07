@@ -21,13 +21,84 @@ Styleboard
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/styleboard/Styleboard2.png)
 
 ### Design sketches
-Here is an overview of the sketches.
 
-### Design
-Here is an overview of the design.
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Sketches.png)
 
-### High-Fi wireframes
-Here is an overview of the high-fi wireframes.
+### 3D Blender
 
 
 
+### Wireframes
+
+**Lo-fi wireframes**
+
+`First wireframes`
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/FirstLo-fi1.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/FirstLo-fi2.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/FirstLo-fi3.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/FirstLo-fi4.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/FirstLo-fi5.png)
+
+`Second wireframes`
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/SecondLo-fi1.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/SecondLo-fi2.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/SecondLo-fi3.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/SecondLo-fi4.png)
+
+
+**Mid-fi wireframes**
+
+`First wireframes`
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/FirstMid-fi1.png)
+
+`Second wireframes`
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/SecondMid-fi1.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/SecondMid-fi2.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/SecondMid-fi3.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/SecondMid-fi4.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/SecondMid-fi5.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/SecondMi-fi6.png)
+
+**Hi-fi wireframes**
+
+`First wireframes`
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/FirstHi-fi1.png)
+
+`Second wireframes`
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/SecondHi-fi1.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/SecondHi-fi2.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/SecondHi-fi3.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/SecondHi-fi4.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/SecondHi-fi5.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/SecondHi-fi6.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/SecondHi-fi7.png)
+
+
+### Final design
+
+
+### Mockups
