@@ -1,6 +1,3 @@
-### Design brainstorm
-Here is an overview of the brainstorm on the design.
-
 ### Moodboard/Styleboard
 
 **Style exploration 1**
