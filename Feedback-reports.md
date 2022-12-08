@@ -101,3 +101,13 @@ On 14 November we had to present our pitchdeck. A first idea before having a fle
 
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/feedback/feedback3.png)
+
+### Feedback testing moment
+
+There was a testing moment at school on 8 December. This gave us a chance to get feedback from fellow students, our coach and other teachers. 
+
+After testing, the students' opinions were positive, they saw the hard work and found the steps very interesting. One working point is to create a back button, this would improve the flow. With our coach and other teachers, we got some less good news. The problem came up that there are too many clicks. There are indeed many steps and the user has to read and click a lot. We want to change this by putting the quotes/reviews by the sections they belong to. This would make it more coherent and by using videos we can show the features better. 
+
+Because there are so many steps, the usps are somewhat hidden between the screens. We need to bring more attention to the 3 big usps: lock, handles and wrapping. This way, we can bring more attention to the important parts without them getting in between the heap. After the testing moment, we took some time to go over everything we are going to change. Which things we will delete and which parts we will definitely highlight. 
+
+Our storytelling idea became a bit stately as we focused on features. We were told that there should be more of an experience. We don't know if this suits our client. We will definitely discuss this with them sometime. We wanted to put in personalisation, but this was seen as a purchase requirement. We will have to go over everything again how we can improve our flow and make it more fun so that there is some kind of experience, without going away from the Samsonite brand. We are going to work hard to improve our prototype.
