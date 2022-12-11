@@ -55,4 +55,13 @@ Delphine
 
 Louise 
 
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/toggle/TogglLV_W5.png)
+
 Delphine
+
+**Monday 12 - Sunday 18 December**
+
+Louise 
+
+Delphine
+
