@@ -111,3 +111,13 @@ After testing, the students' opinions were positive, they saw the hard work and 
 Because there are so many steps, the usps are somewhat hidden between the screens. We need to bring more attention to the 3 big usps: lock, handles and wrapping. This way, we can bring more attention to the important parts without them getting in between the heap. After the testing moment, we took some time to go over everything we are going to change. Which things we will delete and which parts we will definitely highlight. 
 
 Our storytelling idea became a bit stately as we focused on features. We were told that there should be more of an experience. We don't know if this suits our client. We will definitely discuss this with them sometime. We wanted to put in personalisation, but this was seen as a purchase requirement. We will have to go over everything again how we can improve our flow and make it more fun so that there is some kind of experience, without going away from the Samsonite brand. We are going to work hard to improve our prototype.
+
+### User testing
+
+On 13 December, I ran some user tests with our prototype. We would like everything to be clear and the flow to be right. It is also instructive to see where the test subjects click and how they look at everything properly. What stands out the most? And do the features come out well? Does it achieve the goal of giving good info about the case? 
+
+What struck me most is that everyone is very positive about the reviews. The layout is very clear. It invites you to read them all. The problem now is that they are not so clear that they are buttons. But that has now been fixed. There was also some negative feedback about the use of colour, we are using more neutral colours associated with the Samsonite brand. We are trying to make it more vibrant through animations and gifs. Which is very appreciated.
+
+It is also good that it is indicated where to click if there is no arrow. The grey sphere was a good idea. The flow is compact, there is a good overview of all functions. The videos (gifs) are a nice extra, they really show how to use the case without being too long-winded. 
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/research/usertesting.jpg)
