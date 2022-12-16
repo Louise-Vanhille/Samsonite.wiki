@@ -71,6 +71,14 @@ They also felt it was more interesting for the user if the indicator is more com
 
 With the model, the material is a bit complicated, it would be better to list an advantage. The packing weight would also be better listed again at the packing section. During the week, we are also going to get videos. These will be more professional than the ones we have made now. We also had a good idea to incorporate the quotes in them so that they stand together with the topic.
 
+**Week 6: 16 December**
+
+On 16 December, we had our final video call with Samsonite. We showed our campaign and went through our prototype. 
+
+The campaign has beautiful visuals. We had chosen Dare to try. But according to them, it is negative. It's a kind of threshold that people have to cross. After some deliberation, we chose Expect innovation. It fits well with the Ibon. There was also a misunderstanding around the shop page on social media. On their Facebook and Instagram, the price was wrong because it is through the Irish site. That will all be sorted out though. It was also cool that today the yellow case was launched on the website.
+
+They were very happy with our prototype. There were some working points. The icon to change packing type was in an unclear place. Now it is near the titles. At the page of the videos, it is better that there are subtitles so that people know what is coming next. The problem with transport is that due to time constraints, we cannot make videos in the airport or on the train. Their idea is that we generalise it, but we are going to try our best to put an image with it anyway because it is important to show that there are advantages with each mode of transport. 
+
 ### Feedback coach
 
 **First meeting**
