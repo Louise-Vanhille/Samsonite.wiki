@@ -175,6 +175,7 @@ _Frequent travellers who want a durable luggage that they can easily carry aroun
 ### Surveys
 
 **Survey for clients who already bought the IBON suitcase**
+
 **_10 participants_**
 
 1. How old are you?
@@ -198,6 +199,7 @@ Link to the survey:
 * https://forms.office.com/r/Kiq0znxHDG
 
 **Survey for travellers who don't have the IBON suitcase**
+
 **_51 participants_**
 
 1. What is your age?
