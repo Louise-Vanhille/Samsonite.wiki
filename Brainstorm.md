@@ -4,7 +4,7 @@ We thought about who would buy this case. Travellers who go on holiday often was
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Brainstorm-user.png)
 
-### Brainstorm Concept
+### Brainstorm concept
 
 Before coming up with the concept, we looked at three pillars. The product, the brand and the needs. We wrote down what comes to mind when we think of these pillars. This helped us come up with an initial idea for our concept.
 
