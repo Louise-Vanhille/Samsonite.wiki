@@ -147,9 +147,29 @@ How to Choose Luggage, Packs and Bags:
 
 
 ### Target audience
-After performing surveys and observations we came to the conclusion that the suitcase is for frequent travellers who want a durable suitcase that they can easily carry around during the transport to their travel destination. These travellers are open to innovation and are willing to pay for better quality and service.
+After performing surveys and observations we came to the conclusion that the suitcase is for travellers who frequently go on 1-2 weeks trips and want a durable suitcase that they can easily carry around during the transport to their travel destination. These travellers are open to innovation and are willing to pay for better quality and service.
 
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Brainstorm-user.png)
+**Brainstorm target audience**
+
+We thought about who would buy this case. Travellers who go on holiday often was an obvious choice. It is also necessary for the suitcase to be sturdy and durable for these travellers. They go by all kinds of means of transport by now. And it is also convenient that the suitcases are easy to use.
+
+**Highlights**
+* Travellers by plane
+* Travellers by car
+* Travellers by train
+* Ideal for a 2 weeks trip
+* Not for a 3 day citytrip
+* Frequent travellers
+* Personalize suitcase with tag
+* Roadtrip travellers
+* Willing to pay for quality
+* Wanting safe storage
+* Easier to carry
+* More and organized space
+* People who want durable suitcases
+* Long warranty (5 years)
+
+_Frequent travellers who want a durable luggage that they can easily carry around during the transport to their travel destination._
 
 
 ### Surveys
