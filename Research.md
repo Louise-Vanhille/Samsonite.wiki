@@ -146,8 +146,8 @@ How to Choose Luggage, Packs and Bags:
 * https://www.rei.com/learn/expert-advice/luggage-packs.html
 
 
-### Research target audience
-It is a bit difficult to figure out a target audience without having tried the case ourselves. We would also have preferred to ask some people questions beforehand. Together, we came to a conclusion that it is about people who travel often and need a good, durable and sturdy suitcase. So they can travel to their destination easily and without worries.
+### Target audience
+After performing surveys and observations we came to the conclusion that the suitcase is for frequent travellers who want a durable suitcase that they can easily carry around during the transport to their travel destination. These travellers are open to innovation and are willing to pay for better quality and service.
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Brainstorm-user.png)
 
