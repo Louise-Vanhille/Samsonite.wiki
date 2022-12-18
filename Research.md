@@ -175,6 +175,7 @@ _Frequent travellers who want a durable luggage that they can easily carry aroun
 ### Surveys
 
 **Survey for clients who already bought the IBON suitcase**
+**_10 participants_**
 
 1. How old are you?
 2. How often do you travel?
@@ -192,10 +193,12 @@ _Frequent travellers who want a durable luggage that they can easily carry aroun
 14. Did you have trouble adapting to the new locking system?
 15. If so, what were these troubles?
 
+
 Link to the survey:
 * https://forms.office.com/r/Kiq0znxHDG
 
 **Survey for travellers who don't have the IBON suitcase**
+**_51 participants_**
 
 1. What is your age?
 2. What is your (student) job or what are you studying?
@@ -224,6 +227,7 @@ Link to the survey:
 25. What is the most notable element of this suitcase and would you consider getting the suitcase? Why would you or why not? Watch the IBON luggage (https://www.samsonite.be/nl/ibon-spinner-76cm--off-white/134382-1627.html) for more information.
 26. How can we convince you to try a new product?
 27. If you are happy about a product, do you advertise this product? If yes, how do you do this?
+
 
 Link to the survey:
 * https://forms.gle/VDn46kUSAd5bGmue8
