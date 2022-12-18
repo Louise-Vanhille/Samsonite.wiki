@@ -21,7 +21,7 @@ It is a bit difficult to figure out a target audience without having tried the c
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Brainstorm-user.png)
 
 
-### Interviews
+### Surveys
 
 **Survey for clients who already bought the IBON suitcase**
 
@@ -71,7 +71,7 @@ It is a bit difficult to figure out a target audience without having tried the c
 26. How can we convince you to try a new product?
 27. If you are happy about a product, do you advertise this product? If yes, how do you do this?
 
-### Rapid Ethnography
+### Rapid Ethnography (observations)
 
 **Samsonite Store Bruges**
 
