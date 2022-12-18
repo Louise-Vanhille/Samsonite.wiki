@@ -25,3 +25,13 @@ Once they land on the website, they can visit the interactive web experience tha
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/Instagram.png)
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/Facebook.png)
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/Extras.png)
+
+### Brainstorm
+
+_Campaign slogan_
+
+_Existing Samsonite campaigns_
+
+_Interesting campaigns_
+
+_Trials_
