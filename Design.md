@@ -30,6 +30,12 @@ Styleboard
 
 ### Photography
 
+_Ibon photoshoot in Kortrijk_
+
+We did a photoshoot with our white and blue Ibon suitcases in Kortrijk. This way we could make some new product shots of the suitcases which we later integrated in our #MySamsonite picture gallery.
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Photography.png)
+
 ### Wireframes
 
 **Lo-fi wireframes**
