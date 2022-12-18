@@ -9,6 +9,7 @@ Since 1910, Samsonite has been known for exceptional luggage combining bold desi
 
 ### The roles
 * Primary research
+** Surveys
 
 ### The team
 Louise Vanhille, a 22-year-old student who loves drawing, making animations, and taking 1000 pictures of her cats. 
