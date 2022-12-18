@@ -55,6 +55,15 @@ _Campaign slogan_
 
 _Existing Samsonite campaigns_
 
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/SamsoniteCampaigns.png)
+
 _Interesting campaigns_
 
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/CampaignInspo.png)
+
+
 _Trials_
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/SocialMedia.png)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/Airport.png)
+
