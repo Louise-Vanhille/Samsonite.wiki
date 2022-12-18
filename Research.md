@@ -65,6 +65,24 @@ Walmart website:
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Reviews.png)
 
+
+**Videos Ibon + Samsonite**
+
+Ibon product video:
+https://www.youtube.com/watch?v=EXmXsDVFznM
+
+Ibon features video:
+https://www.youtube.com/watch?v=4yE-8gQrD8o
+
+Ibon teaser video:
+https://www.youtube.com/watch?v=wi9RkCEknHM
+
+Ibon demo video:
+https://www.youtube.com/watch?v=xonZjjz4W3s
+
+Samsonite promo video:
+https://www.youtube.com/watch?v=NJhQuennCHE
+
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Videos.png)
 
 
