@@ -11,7 +11,31 @@ We have done a lot of searching for what the product can do. The videos are a gr
 ### Research client
 Samsonite is known for its premium products, but we wanted to dig a little deeper about the brand. Why do people buy Samsonite items over other brands. And what does the competition look like? We also read some papers on the Samsonite company and on traveller behaviour.
 
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Competition.png)
+**Competition analysis**
+
+_Delsey_
+* It offers some great innovations.
+* Committed to protecting the environment by using 100% recyclable materials for its suitcases.
+* They offer a lifetime warranty, but not on all their cases. Otherwise, you can get a warranty of up to 10 years.
+* TSA-approved locks for better security, and the sturdy wheels and retractable handle for easy maneuvering.
+
+_Bric's_
+* The luggage is both high quality and super chic.
+* The Italian brand is best known for its leather, which it even uses as trim on non-leather suitcases.
+* It is a lightweight and yet holds a lot inside so you can stay organized.
+* It proves to be durable and comes in different styles and colors.
+
+_Travelpro_
+* Offers better interior packing options, which gives you ample space to pack your belongings.
+* It has dividers and plenty of zipper pockets to stow away your items.
+* USB port where you can charge your devices on the go.
+* Downside to this suitcase is that it is heavy.
+
+_SwissGear_
+* Made of a tough material that will endure rough treatment with a scratch resistant surface.
+* Case is expandable to allow you more room when you need it.
+* Well priced case offers a great deal and is one of the largest and lightest cases.
+* Great suitcase being affordable, durable and lightweight.
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Papers.png)
 
