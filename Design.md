@@ -100,5 +100,18 @@ Styleboard
 
 ### Final design
 
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/finaldesign1.png)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/finaldesign2.png)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/finaldesign3.png)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/finaldesign4.png)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/finaldesign5.png)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/finaldesign6.png)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/finaldesign7.png)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/finaldesign8.png)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/finaldesign9.png)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/finaldesign10.png)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/finaldesign11.png)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/finaldesign12.png)
+
 
 ### Mockups
