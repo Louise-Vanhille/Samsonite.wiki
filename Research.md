@@ -1,7 +1,55 @@
 ### Research product
 We have done a lot of searching for what the product can do. The videos are a great help. It's all much clearer when you see what the features are. What was also interesting was the reviews. Online they were hard to find though, but the Wallmart and Bestbuy websites have a lot of reviews with pictures. This gave us really honest opinions. There are also many newspaper articles about the suitcase.
 
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Articles.png)
+**Articles**
+
+Krantenartikel Ibon (De Tijd):
+* https://www.tijd.be/ondernemen/toerisme/belgen-ontwerpen-reiskoffer-van-de-toekomst/10356556.html
+
+Krantenartikel Ibon (HLN):
+* https://www.hln.be/reizen/we-reizen-anders-dus-komt-samsonite-met-koffer-van-de-toekomst-de-handigste-valies-opent-vooraan~af70d068/
+
+Magazine Ibon artikel:
+* https://medialibrary.uantwerpen.be/online/magazine/MUA43/14/
+
+Why would you choose for Samsonite?:
+* https://travelccessories.com/how-good-is-samsonite-luggage/
+
+Is Samsonite a good brand?:
+* https://www.luggageandsuitcase.com/is-samsonite-a-good-brand/
+
+Is Samsonite worth buying?:
+* https://www.pilotplans.com/blog/samsonite-review
+
+Samsonite review:
+* https://travelccessories.com/is-samsonite-luggage-worth-the-higher-price-tag/
+
+Why is Samsonite so expensive?:
+* https://travelclosely.com/2021/06/19/why-are-samsonite-suitcases-so-expensive/
+
+Review of Samsonite brand:
+* https://allforthetrip.com/is-samsonite-a-good-brand/
+
+Design Achilles:
+* https://www.achilles.be/case/ibon-innovative-suitcase/
+
+Uitvinder Ibon:
+* https://be.linkedin.com/posts/erik-sijmons-b7919414_design-travel-innovation-activity-6885197895600025600-RWu3?trk=public_profile_like_view
+
+History of Samsonite:
+* https://corporate.samsonite.com/en/about-us.html
+
+People buy Samsonite:
+* https://ashishktiwari.blogspot.com/2012/09/people-buy-samsonite-to-experience.html
+
+Samsonite is adapting:
+* https://www.businessinsider.com/sc/how-samsonite-adapted-to-travel-industry-changes-with-paypal-2021-9?r=US&IR=T
+
+Reviews Samsonite Quora:
+* https://www.quora.com/What-is-your-perception-of-Samsonites-brand-over-Ricardo-Delsey-Tumi-Rimowa-and-others-Do-you-care-about-brands-when-it-comes-to-mid-priced-luggage
+
+Questions people ask about Samsonite:
+* https://answerthepublic.com/research/on/samsonite
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Reviews.png)
 
