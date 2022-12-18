@@ -77,3 +77,7 @@ On 22 November, we had the opportunity to present our pitch. We could already sh
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/project%20pitch/Slide%2012.jpg)
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/project%20pitch/Slide%2013.jpg)
+
+### Jury presentation
+
+On 22 December, we have the opportunity to present our final presentation and show what we created for Samsonite. We will show what we have done during the past 6 weeks. And what all we had learned from it. With a demo of our final prototype, we can show our creation.
