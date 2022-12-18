@@ -30,6 +30,29 @@ Once they land on the website, they can visit the interactive web experience tha
 
 _Campaign slogan_
 
+* Dare to try Ibon
+* A story awaits
+* Where to next
+* Make it happen
+* Do it your way
+* Trust your future
+* Follow your dreams
+* Not regrets
+* Power-up
+* Life is better
+* Expect innovation
+* Never-ending story
+* One of a kind
+* Unconditional trust
+* Born to be special
+* Rather be unique
+* Making the difference
+* Something to believe in
+* Hot every season
+* The one you desire
+* Feel the seasons change
+* When busy, pack quickly
+
 _Existing Samsonite campaigns_
 
 _Interesting campaigns_
