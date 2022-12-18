@@ -171,7 +171,7 @@ During this day I also visited Inno Sint-Niklaas and A.S.Adventure Sint-Niklaas 
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/observations/TimsSintNiklaas.png)
 
-### User tests
+### Product user testsing
 
 `Questions`
 
@@ -292,5 +292,10 @@ After testing, it became clear that the functionalities of the suitcase are fant
 
 ### Insights
 
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/research/Insights%20(1).png)
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/research/Insights%20(2).png)
+_Survey Ibon users_
+
+* Packing system feels more natural.
+* Easy to adapt to the TSA lock system.
+* Compression keeps the items in place.
+* Reviews influence prospective buyers.
+* 4,5/5 score for the Ibon suitcase.
