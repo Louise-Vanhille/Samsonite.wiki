@@ -41,6 +41,9 @@ It is a bit difficult to figure out a target audience without having tried the c
 14. Did you have trouble adapting to the new locking system?
 15. If so, what were these troubles?
 
+Link to the survey:
+* https://forms.office.com/r/Kiq0znxHDG
+
 **Survey for travellers who don't have the IBON suitcase**
 
 1. What is your age?
@@ -70,6 +73,9 @@ It is a bit difficult to figure out a target audience without having tried the c
 25. What is the most notable element of this suitcase and would you consider getting the suitcase? Why would you or why not? Watch the IBON luggage (https://www.samsonite.be/nl/ibon-spinner-76cm--off-white/134382-1627.html) for more information.
 26. How can we convince you to try a new product?
 27. If you are happy about a product, do you advertise this product? If yes, how do you do this?
+
+Link to the survey:
+* https://forms.gle/VDn46kUSAd5bGmue8
 
 ### Rapid Ethnography (observations)
 
