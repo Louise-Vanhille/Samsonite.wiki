@@ -10,5 +10,5 @@ TSA lock.
 ### The challenge
 BON's design is innovative but not traditional. As a result, the public is not familiar with it, nor are its many benefits immediately apparent. Samsonite is itself now what reservations or concerns people have at first sight and how we can address these in a creative way.
 
-### What to expect
+### The request
 Developing a new communication concept with associated visual content that solves the challenge and appeals to the target audience found.
