@@ -171,7 +171,7 @@ During this day I also visited Inno Sint-Niklaas and A.S.Adventure Sint-Niklaas 
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/observations/TimsSintNiklaas.png)
 
-### Product user testsing
+### Product user testing
 
 `Questions`
 
@@ -331,7 +331,7 @@ _Product user testing_
 * After testing the Ibon and understanding its features, opinions changed positively towards the suitcase.
 * The price is worth it because of the quality and service Samsonite offers.
 
-_Ibon suitcase (our main focus)_
+**_Ibon suitcase (our main focus)_**
 
 ERGONOMIC DESIGN IS GOOD FOR THE HEALTH.
 * From the first core cluster 'ergonomic' we could deduce that the ergonomic design with its multiple handles is useful for people with back problems. It also prevents health problems while carrying a suitcase.
