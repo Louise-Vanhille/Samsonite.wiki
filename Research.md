@@ -51,6 +51,18 @@ Reviews Samsonite Quora:
 Questions people ask about Samsonite:
 * https://answerthepublic.com/research/on/samsonite
 
+
+**Reviews Ibon**
+
+Samsonite USA website:
+* https://shop.samsonite.com/luggage/checked-luggage/ibon-large-spinner/134382XXXX.html?dwvar_134382XXXX_color=1343821247&cgidmaster=
+
+Best Buy website:
+* https://www.bestbuy.ca/en-ca/product/samsonite-ibon-28-5-hard-side-luggage-black/15781453
+
+Walmart website:
+* https://www.walmart.ca/en/ip/Samsonite-IBON-28-5-Hard-Side-Luggage-Black/PRD4VOHTB5LW00J
+
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Reviews.png)
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Videos.png)
