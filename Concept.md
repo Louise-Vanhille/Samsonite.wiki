@@ -1,7 +1,7 @@
 ### Problem space definition
 How can we show the benefits of the IBON suitcase in a clear way?
 
-### First concept
+### Concept
 An interactive web experience that brings a journey with the Ibon suitcase to life.
 
 ### Concept description
