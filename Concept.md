@@ -1,5 +1,5 @@
 ### Problem space definition
-How can we show the benefits of the IBON suitcase in a clear way?
+Can an interactive web experience allow people to try out the suitcase without a physical encounter, so that the benefits and positive reviews from other customers become clear?
 
 ### Concept
 An interactive web experience that brings a journey with the Ibon suitcase to life.
