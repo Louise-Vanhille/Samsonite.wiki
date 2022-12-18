@@ -52,7 +52,6 @@ Questions people ask about Samsonite:
 * https://answerthepublic.com/research/on/samsonite
 
 
-
 **Reviews Ibon**
 
 Samsonite USA website:
@@ -98,7 +97,36 @@ _SwissGear_
 * Well priced case offers a great deal and is one of the largest and lightest cases.
 * Great suitcase being affordable, durable and lightweight.
 
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Papers.png)
+
+**Papers**
+
+Consumer response to innovative products:
+* https://edepot.wur.nl/121564
+
+The eight essentials of innovation:
+* https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-eight-essentials-of-innovation
+
+Effect of consumer innovativeness on new product purchase intentions through learning process and perceived value:
+* https://www.tandfonline.com/doi/pdf/10.1080/23311975.2019.1698849
+
+The emergence of a new product on the market and its impact on consumers:
+* https://www.researchgate.net/publication/331375266_The_emergence_of_a_new_product_on_the_market_and_its_impact_on_consumers
+
+Strong Anxiety Boosts New Product Adoption When Hope Is Also Strong:
+* https://www.researchgate.net/publication/342849755_Strong_Anxiety_Boosts_New_Product_Adoption_When_Hope_Is_Also_Strong
+
+I am afraid, so I buy it! The effects of anxiety on consumer assimilation and differentiation needs amongst individuals primed with independent and interdependent self-construal:
+* https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0256483
+
+Samsonite Case Study:
+* https://www.academia.edu/35761825/Samsonite_Case_Study
+
+Research with travelers helps Samsonite develop a convenient new line of luggage:
+* https://www.quirks.com/articles/research-with-travelers-helps-samsonite-develop-a-convenient-new-line-of-luggage
+
+How to Choose Luggage, Packs and Bags:
+* https://www.rei.com/learn/expert-advice/luggage-packs.html
+
 
 ### Research target audience
 It is a bit difficult to figure out a target audience without having tried the case ourselves. We would also have preferred to ask some people questions beforehand. Together, we came to a conclusion that it is about people who travel often and need a good, durable and sturdy suitcase. So they can travel to their destination easily and without worries.
