@@ -28,6 +28,8 @@ Styleboard
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Renders.jpg)
 
+### Photography
+
 ### Wireframes
 
 **Lo-fi wireframes**
