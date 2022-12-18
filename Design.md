@@ -125,5 +125,3 @@ We did a photoshoot with our white and blue Ibon suitcases in Kortrijk. This way
 ### Mockups
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/MOCKUPS.jpg)
-
-### Case movie
