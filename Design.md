@@ -26,7 +26,7 @@ Styleboard
 
 ### 3D Blender
 
-
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Renders.jpg)
 
 ### Wireframes
 
