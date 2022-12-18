@@ -52,7 +52,7 @@ We did a photoshoot with our white and blue Ibon suitcases in Kortrijk. This way
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/FirstLo-fi5.png)
 
-`Second wireframes`
+`Final wireframes`
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/SecondLo-fi1.png)
 
@@ -69,7 +69,7 @@ We did a photoshoot with our white and blue Ibon suitcases in Kortrijk. This way
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/FirstMid-fi1.png)
 
-`Second wireframes`
+`Final wireframes`
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/SecondMid-fi1.png)
 
@@ -89,7 +89,7 @@ We did a photoshoot with our white and blue Ibon suitcases in Kortrijk. This way
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/FirstHi-fi1.png)
 
-`Second wireframes`
+`Final wireframes`
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/SecondHi-fi1.png)
 
