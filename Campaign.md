@@ -4,6 +4,7 @@ The campaign will be shared on Instagram and Facebook where people are able to n
 
 Once they land on the website, they can visit the interactive web experience that makes it possible for people to have a digital journey with the Ibon suitcase.
 
+
 ### Instagram
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/InstaPost.jpg)
@@ -11,6 +12,7 @@ Once they land on the website, they can visit the interactive web experience tha
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/InstaPost3.jpg)
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/InstaPost4.jpg)
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/InstaPost5.jpg)
+
 
 ### Facebook
 
@@ -20,11 +22,13 @@ Once they land on the website, they can visit the interactive web experience tha
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/FbPost4.jpg)
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/FbPost5.jpg)
 
+
 ### Mockups
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/Instagram.png)
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/Facebook.png)
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/Extras.png)
+
 
 ### Brainstorm
 
@@ -53,9 +57,11 @@ _Campaign slogan_
 * Feel the seasons change
 * When busy, pack quickly
 
+
 _Existing Samsonite campaigns_
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/SamsoniteCampaigns.png)
+
 
 _Interesting campaigns_
 
@@ -66,4 +72,3 @@ _Trials_
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/SocialMedia.png)
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/Airport.png)
-
