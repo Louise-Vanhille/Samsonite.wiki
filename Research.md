@@ -290,6 +290,25 @@ After testing, it became clear that the functionalities of the suitcase are fant
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/research/UserJourneys.png)
 
+### Thematic analysis
+
+9 themes were formed by using axial coding. Using these themes, 3 new core clusters were created. For these 3 core clusters, further investigation has therefore been carried out.
+
+_1. ERGONOMIC_
+* Many handles
+* Convenient design
+* Prevents back problems
+
+_2. ADAPTATION_
+* New way of packing
+* Central position opening
+* Association with a toolbox
+
+_3. KNOWLEDGE_
+* Innovative but nontraditional
+* Need to try it
+* Lack of reviews
+
 ### Insights
 
 _Survey Ibon users_
@@ -299,3 +318,34 @@ _Survey Ibon users_
 * Compression keeps the items in place.
 * Reviews influence prospective buyers.
 * 4,5/5 score for the Ibon suitcase.
+
+_Observations in stores_
+
+* There's a lack of space in the shops to attract attention to the suitcase.
+* Because the case does not look like a standard suitcase, it creates doubt or curiosity in people.
+* The lack of or incorrect explanation of the case in various shops is negative for sales.
+
+_Product user testing_
+
+* There is no more struggles with zippers that quickly break due to the handy lock at the front.
+* After testing the Ibon and understanding its features, opinions changed positively towards the suitcase.
+* The price is worth it because of the quality and service Samsonite offers.
+
+_Ibon suitcase (our main focus)_
+
+* ERGONOMIC DESIGN IS GOOD FOR THE HEALTH.
+From the first core cluster 'ergonomic' we could deduce that the ergonomic design with its multiple handles is useful for people with back problems. It also prevents health problems while carrying a suitcase.
+
+* NECESSARY TO ADAPT TO A NEW SUITCASE.
+The second core cluster 'adaptation' made us aware that people are unfamiliar with a nontraditional suitcase, therefore it’s raising concerns about how easy it will be to adapt to the new way of using it while travelling.
+
+* DECISIONS RELY ON THE OPINION OF OTHERS.
+Our third core cluster 'knowledge' has shown us that people rely on other customers opinions when making decisions, if not many reviews are shared it's hard to tell if the suitcase is worth purchasing.
+
+### Design principles
+
+_Based on Ibon suitcase insights_
+
+* RAISING AWARENESS OF THE BENEFITS.
+* TRY THE SUITCASE WITHOUT PHYSICAL ENCOUNTER.
+* STRENGTHEN KNOWLEDGE BY SHARING CUSTOMERS' EXPERIENCES.
