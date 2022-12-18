@@ -11,3 +11,5 @@ Since 1910, Samsonite has been known for exceptional luggage combining bold desi
 Louise Vanhille, a 22-year-old student who loves drawing, making animations, and taking 1000 pictures of her cats. 
 Delphine Wylin, a 24-year-old student with a passion for design and all things cute. Often can be found behind a screen, making illustrations or watching Netflix.
 
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Team_image.jpg)
+
