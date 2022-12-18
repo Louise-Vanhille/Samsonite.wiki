@@ -6,19 +6,19 @@ Once they land on the website, they can visit the interactive web experience tha
 
 ### Instagram
 
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/Instagram.png)
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/Facebook.png)
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/Extras.png)
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/Facebook.png)
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/Extras.png)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/InstaPost.png)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/InstaPost2.png)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/InstaPost3.png)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/InstaPost4.png)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/InstaPost5.png)
 
 ### Facebook
 
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/Instagram.png)
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/Facebook.png)
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/Extras.png)
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/Facebook.png)
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/Extras.png)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/FbPost.png)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/FbPost2.png)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/FbPost3.png)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/FbPost4.png)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/FbPost5.png)
 
 ### Mockups
 
