@@ -333,14 +333,14 @@ _Product user testing_
 
 _Ibon suitcase (our main focus)_
 
-* ERGONOMIC DESIGN IS GOOD FOR THE HEALTH.
-From the first core cluster 'ergonomic' we could deduce that the ergonomic design with its multiple handles is useful for people with back problems. It also prevents health problems while carrying a suitcase.
+ERGONOMIC DESIGN IS GOOD FOR THE HEALTH.
+* From the first core cluster 'ergonomic' we could deduce that the ergonomic design with its multiple handles is useful for people with back problems. It also prevents health problems while carrying a suitcase.
 
-* NECESSARY TO ADAPT TO A NEW SUITCASE.
-The second core cluster 'adaptation' made us aware that people are unfamiliar with a nontraditional suitcase, therefore it’s raising concerns about how easy it will be to adapt to the new way of using it while travelling.
+NECESSARY TO ADAPT TO A NEW SUITCASE.
+* The second core cluster 'adaptation' made us aware that people are unfamiliar with a nontraditional suitcase, therefore it’s raising concerns about how easy it will be to adapt to the new way of using it while travelling.
 
-* DECISIONS RELY ON THE OPINION OF OTHERS.
-Our third core cluster 'knowledge' has shown us that people rely on other customers opinions when making decisions, if not many reviews are shared it's hard to tell if the suitcase is worth purchasing.
+DECISIONS RELY ON THE OPINION OF OTHERS.
+* Our third core cluster 'knowledge' has shown us that people rely on other customers opinions when making decisions, if not many reviews are shared it's hard to tell if the suitcase is worth purchasing.
 
 ### Design principles
 
