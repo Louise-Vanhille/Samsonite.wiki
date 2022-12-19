@@ -2,48 +2,48 @@
 
 **UX RESEARCH**
 
-* Target audience: Louise + Delphine
-* Concept: Louise + Delphine
-* Papers and articles: Louise + Delphine
-* Survey Ibon owners: Louise + Delphine
-* Survey travellers: Delphine
-* Observations: Louise + Delphine
-* Thematic analysis: Delphine
-* Competition analysis: Delphine
-* Content list: Louise
-* Personas: Louise
-* Empathy maps: Louise
-* User journeys: Louise
-* Insights: Delphine
-* Design principles: Delphine
-* Product user testing: Louise
-* Lo-fi wireframes: Delphine
-* Mid-fi wireframes: Louise
+* Target audience: _Louise + Delphine_
+* Concept: _Louise + Delphine_
+* Papers and articles: _Louise + Delphine_
+* Survey Ibon owners: _Louise + Delphine_
+* Survey travellers: _Delphine_
+* Observations: _Louise + Delphine_
+* Thematic analysis: _Delphine_
+* Competition analysis: _Delphine_
+* Content list: _Louise_
+* Personas: _Louise_
+* Empathy maps: _Louise_
+* User journeys: _Louise_
+* Insights: _Delphine_
+* Design principles: _Delphine_
+* Product user testing: _Louise_
+* Lo-fi wireframes: _Delphine_
+* Mid-fi wireframes: _Louise_
 
 
 **DESIGN**
 
-* Moodboard: Louise
-* Styleboard: Delphine
-* Hi-fi wireframes: Louise + Delphine
-* UX/UI design: Louise + Delphine
-* Clickable prototype: Louise
-* Interactive components Figma: Louise
-* Social media campaign: Delphine
-* Icons: Louise
-* 3D design: Delphine
-* Photography: Delphine
-* Mockups: Delphine
-* Case movie: Louise
-* Behance page: Delphine
-* User testing: Louise
+* Moodboard: _Louise_
+* Styleboard: _Delphine_
+* Hi-fi wireframes: _Louise + Delphine_
+* UX/UI design: _Louise + Delphine_
+* Clickable prototype: _Louise_
+* Interactive components Figma: _Louise_
+* Social media campaign: _Delphine_
+* Icons: _Louise_
+* 3D design: _Delphine_
+* Photography: _Delphine_
+* Mockups: _Delphine_
+* Case movie: _Louise_
+* Behance page: _Delphine_
+* User testing: _Louise_
 
 **EXTRAS**
-* Reports feedback client and coach: Louise
-* Weekly reflections: Louise + Delphine
-* Toggl timesheets: Louise + Delphine
-* GitHub projects: Louise + Delphine
-* GitHub wiki: Louise + Delphine
+* Reports feedback client and coach: _Louise_
+* Weekly reflections: _Louise + Delphine_
+* Toggl timesheets: _Louise + Delphine_
+* GitHub projects: _Louise + Delphine_
+* GitHub wiki: _Louise + Delphine_
 
 ### Toggl overview
 Here is an overview of Toggl.
