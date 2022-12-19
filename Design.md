@@ -50,11 +50,11 @@ The software we used for the 3D design is Blender, we made renders of the still 
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/RemoveDividerIbon.gif)
 
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/OpeningDivider.gif)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/ibon_OpeningDivider.gif)
 
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/ItemsDivider.gif)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/ibon_ItemsDivider.gif)
 
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/CloseItemsDivider.gif)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/ibon_CloseItemsDivider.gif)
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/ibon_PackingAdventure.gif)
 
@@ -64,7 +64,7 @@ The software we used for the 3D design is Blender, we made renders of the still 
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/ibon_PackingAdventureBathroom.gif)
 
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/DividersOnItems.gif)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/ibon_DividersOnItems.gif)
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/ibon_Unpacking.gif)
 
