@@ -84,7 +84,7 @@ We created an interactive experience to discover the ibon and have a better over
 
 With our campaign expect innovation, we want to encourage people to go for a suitcase of the future.
 
-### Sketches
+### Sketch storyboard
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/casemovie/Storyboard%20Scene%201%20%2B%202.png)
 
@@ -99,6 +99,6 @@ With our campaign expect innovation, we want to encourage people to go for a sui
 
 ### Illustrations
 
-### Scenes
+### Storyboard
 
 ### Video
