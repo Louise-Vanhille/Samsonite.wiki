@@ -86,6 +86,9 @@ With our campaign expect innovation, we want to encourage people to go for a sui
 
 ### Sketches
 
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/casemovie/Storyboard%20Scene%201%20%2B%202.png)
+
+
 ### Illustrations
 
 ### Scenes
