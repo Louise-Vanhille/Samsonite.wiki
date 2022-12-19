@@ -99,11 +99,27 @@ With our campaign expect innovation, we want to encourage people to go for a sui
 
 ### Sketches illustrations
 
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/casemovie/Sketches.png)
 
 ### Storyboard
 
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/casemovie/Storyboard1.png)
+
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/casemovie/Storyboard2png.png)
+
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/casemovie/Storyboard3.png)
+
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/casemovie/Storyboard4.png)
+
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/casemovie/Storyboard5.png)
 
 ### Illustrations
 
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/casemovie/Illustrations.png)
 
 ### Video
+
