@@ -20,11 +20,9 @@ Styleboard
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/styleboard/Styleboard2.png)
 
-### Design sketches
-
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Sketches.png)
-
 ### Icons
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Icons.png)
 
 ### 3D design
 
