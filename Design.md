@@ -73,7 +73,7 @@ The software we used for the 3D design is Blender, we made renders of the still 
 
 _Ibon photoshoot in Kortrijk_
 
-We did a photoshoot with our white and blue Ibon suitcases in Kortrijk. This way we could make some new product shots of the suitcases which we later integrated in our #MySamsonite picture gallery.
+We did a photoshoot with our white and blue Ibon suitcases in Kortrijk. This way we could make some new product shots of the suitcases which we later integrated in our #MySamsonite picture gallery. The pictures are edited in Adobe Photoshop.
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Photography.png)
 
