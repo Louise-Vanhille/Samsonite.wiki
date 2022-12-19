@@ -62,7 +62,7 @@ The software we used for the 3D design is Blender, we made renders of the still 
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/ibon_PackingSunvacay.gif)
 
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/ibon_PackingAdventureBathroom.gif)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/ibon_PackingAdentureBathroom.gif)
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/ibon_DividersOnItems.gif)
 
