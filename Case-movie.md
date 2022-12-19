@@ -1,6 +1,6 @@
 ### Analysis
 
-There was an analysing of 7 case movies and these are the most remarkable things for each case movie.
+There was an analysing of 7 case movies and these are the most remarkable things for each case movie:
 
 **Example 1**
 
@@ -59,6 +59,30 @@ There was an analysing of 7 case movies and these are the most remarkable things
 
 
 ### Script
+
+**Scene 1**
+
+Everyone knows Samsonite, the premium American luggage brand known for their suitcases. They are pioneers with their excellent design and think about how people travel.
+
+**Scene 2**
+
+They launched the Ibon last year.  The unconventional look makes people doubtful. The suitcase has many advantages, but can you see them in one picture?
+
+**Scene 3**
+
+The Ibon has so many great features and is recommended for people who travel a lot. The suitcase opens in the front in two halves, now that you see this, aren't you curious? With our project, we want to get people excited.
+
+**Scene 4**
+
+We’ve done a lot of research the past few weeks. 61 people filled in our forms about their travel choices and their introduction to Ibon. We found out that 70% of people leave their belongings in the suitcase, the Ibon serves this purpose. Testers find the suitcase convenient to use with the ergonomic handles. In physical shops there is often no space to test out the suitcase and the given info is insufficient. We want to solve this problem.
+
+**Scene 5**
+
+We created an interactive experience to discover the ibon and have a better overview of its features. You can test everything yourself and see how it all works. While testing the prototype, the inclusion of reviews were well received. Our project will be used in shops and online.
+
+**Scene 6**
+
+With our campaign expect innovation, we want to encourage people to go for a suitcase of the future.
 
 ### Sketches
 
