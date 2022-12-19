@@ -125,3 +125,14 @@ We did a photoshoot with our white and blue Ibon suitcases in Kortrijk. This way
 ### Mockups
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/MOCKUPS.jpg)
+
+
+### User testing
+
+On 13 December, I ran some user tests with our prototype. We would like everything to be clear and the flow to be right. It is also instructive to see where the test subjects click and how they look at everything properly. What stands out the most? And do the features come out well? Does it achieve the goal of giving good info about the case? 
+
+What struck me most is that everyone is very positive about the reviews. The layout is very clear. It invites you to read them all. The problem now is that they are not so clear that they are buttons. But that has now been fixed. There was also some negative feedback about the use of colour, we are using more neutral colours associated with the Samsonite brand. We are trying to make it more vibrant through animations and gifs. Which is very appreciated.
+
+It is also good that it is indicated where to click if there is no arrow. The grey sphere was a good idea. The flow is compact, there is a good overview of all functions. The videos (gifs) are a nice extra, they really show how to use the case without being too long-winded. 
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/research/usertesting.jpg)
