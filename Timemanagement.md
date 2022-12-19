@@ -1,6 +1,49 @@
-### Roles in team
-* Delphine: 
-* Louise: 
+### Our roles
+
+**UX RESEARCH**
+
+* Target audience: Louise + Delphine
+* Concept: Louise + Delphine
+* Papers and articles: Louise + Delphine
+* Survey Ibon owners: Louise + Delphine
+* Survey travellers: Delphine
+* Observations: Louise + Delphine
+* Thematic analysis: Delphine
+* Competition analysis: Delphine
+* Content list: Louise
+* Personas: Louise
+* Empathy maps: Louise
+* User journeys: Louise
+* Insights: Delphine
+* Design principles: Delphine
+* Product user testing: Louise
+* Lo-fi wireframes: Delphine
+* Mid-fi wireframes: Louise
+
+
+**DESIGN**
+
+* Moodboard: Louise
+* Styleboard: Delphine
+* Hi-fi wireframes: Louise + Delphine
+* UX/UI design: Louise + Delphine
+* Clickable prototype: Louise
+* Interactive components Figma: Louise
+* Social media campaign: Delphine
+* Icons: Louise
+* 3D design: Delphine
+* Photography: Delphine
+* Mockups: Delphine
+* Case movie: Louise
+* Behance page: Delphine
+* User testing: Louise
+
+**EXTRAS**
+* Reports feedback client and coach: Louise
+* Weekly reflections: Louise + Delphine
+* Toggl timesheets: Louise + Delphine
+* GitHub projects: Louise + Delphine
+* GitHub wiki: Louise + Delphine
 
 ### Toggl overview
 Here is an overview of Toggl.
