@@ -32,11 +32,42 @@ The software we used for the 3D design is Blender, we made renders of the still 
 
 **Renders**
 
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Renders.jpg)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/Renders.jpg)
 
 **Animations**
 
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/OpeningIbon.gif)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/360_black.gif)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/360_blue.gif)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/360_white.gif)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/360_yellow.gif)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/TSAlock.gif)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/OpeningIbon.gif)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/RemoveDividerIbon.gif)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/OpeningDivider.gif)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/ItemsDivider.gif)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/CloseItemsDivider.gif)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/ibon_PackingAdventure.gif)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/ibon_PackingBusiness.gif)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/ibon_PackingSunvacay.gif)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/ibon_PackingAdventureBathroom.gif)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/DividersOnItems.gif)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/ibon_Unpacking.gif)
+
 
 ### Photography
 
