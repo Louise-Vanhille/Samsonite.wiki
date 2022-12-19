@@ -50,7 +50,7 @@ The software we used for the 3D design is Blender, we made renders of the still 
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/RemoveDividerIbon.gif)
 
-![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/ibon_OpeningDivider.gif)
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/Ibon_OpeningDivider.gif)
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/ibon_ItemsDivider.gif)
 
