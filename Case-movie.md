@@ -123,3 +123,4 @@ With our campaign expect innovation, we want to encourage people to go for a sui
 
 ### Video
 
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/casemovie/casemovie.gif)
