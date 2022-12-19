@@ -369,6 +369,8 @@ _After testing_
 19. Would you recommend it to anyone? Why (not)?
 20. The price is 320 euros. Do you think it is worth the price?
 
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/UserTesting_product.png)
+
 `Thematic analysis`
 
 _Surveys_
