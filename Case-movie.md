@@ -90,6 +90,8 @@ With our campaign expect innovation, we want to encourage people to go for a sui
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/casemovie/Storyboard%20Scene%203%20%2B%204.png)
 
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/casemovie/Storyboard%20Scene%204%20%2B%205.png)
+
 
 
 
