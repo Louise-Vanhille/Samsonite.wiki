@@ -26,9 +26,17 @@ Styleboard
 
 ### Icons
 
-### 3D Blender
+### 3D design
+
+The software we used for the 3D design is Blender, we made renders of the still images. To create the videos we put the renders into After Effects and saved them as gifs.
+
+**Renders**
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Renders.jpg)
+
+**Animations**
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/OpeningIbon.gif)
 
 ### Photography
 
