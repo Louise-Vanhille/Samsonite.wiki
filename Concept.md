@@ -1,7 +1,7 @@
-### Problem space definition
+## Problem space definition
 Can an interactive web experience allow people to try out the suitcase without a physical encounter, so that the benefits and positive reviews from other customers become clear?
 
-### Concept
+## Concept
 An interactive web experience that brings a journey with the Ibon suitcase to life.
 
 ### Concept description
