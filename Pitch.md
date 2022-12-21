@@ -81,3 +81,47 @@ On 22 November, we had the opportunity to present our pitch. We could already sh
 # Jury presentation
 
 On 22 December, we have the opportunity to present our final presentation and show what we created for Samsonite. We will show what we have done during the past 6 weeks. And what all we had learned from it. With a demo of our final prototype, we can show our creation.
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/jury/Jury_Slide1.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/jury/Jury_Slide2.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/jury/Jury_Slide3.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/jury/Jury_Slide4.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/jury/Jury_Slide5.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/jury/Jury_Slide6.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/jury/Jury_Slide7.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/jury/Jury_Slide8.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/jury/Jury_Slide9.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/jury/Jury_Slide10.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/jury/Jury_Slide11.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/jury/Jury_Slide12.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/jury/Jury_Slide13.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/jury/Jury_Slide14.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/jury/Jury_Slide15.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/jury/Jury_Slide16.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/jury/Jury_Slide17.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/jury/Jury_Slide18.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/jury/Jury_Slide19.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/jury/Jury_Slide20.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/jury/Jury_Slide21.png)
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/jury/Jury_Slide22.png)
