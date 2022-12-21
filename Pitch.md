@@ -1,4 +1,4 @@
-### Pitchdeck
+# Pitchdeck
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/pitchdeck/Slide1.jpg)
 
@@ -48,7 +48,7 @@ Before coming up with the concept, we looked at three pillars. The product, the 
 
 So our concept is an interactive storytelling user experience that lets you discover the benefits of the IBON collection. We want to give the customer a user experience that is interactive to show the case's functions in an interesting and clear way without a static picture or boring product video. There is a storytelling element present so can tell the story of the suitcase. At the moment, on the Samsonite’s website, it is not so clear why this is the suitcase of the future. We would love to work on that.
 
-### Pitch
+# Pitch
 
 On 22 November, we had the opportunity to present our pitch. We could already show what we had all done for the research. And what all we had learned from it. With our design choices, we could already explain our concept.  
 
@@ -78,6 +78,6 @@ On 22 November, we had the opportunity to present our pitch. We could already sh
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/pitch/project%20pitch/Slide%2013.jpg)
 
-### Jury presentation
+# Jury presentation
 
 On 22 December, we have the opportunity to present our final presentation and show what we created for Samsonite. We will show what we have done during the past 6 weeks. And what all we had learned from it. With a demo of our final prototype, we can show our creation.
