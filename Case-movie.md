@@ -1,4 +1,4 @@
-### Analysis
+# Analysis
 
 There was an analysing of 7 case movies and these are the most remarkable things for each case movie:
 
@@ -58,7 +58,7 @@ There was an analysing of 7 case movies and these are the most remarkable things
 * Slogan
 
 
-### Script
+# Script
 
 **Scene 1**
 
@@ -84,7 +84,7 @@ We created an interactive experience to discover the ibon and have a better over
 
 With our campaign expect innovation, we want to encourage people to go for a suitcase of the future.
 
-### Sketch storyboard
+# Sketch storyboard
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/casemovie/Storyboard%20Scene%201%20%2B%202.png)
 
@@ -97,11 +97,11 @@ With our campaign expect innovation, we want to encourage people to go for a sui
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/casemovie/Storyboard%20Scene%205%20%2B%207.png)
 
 
-### Sketches illustrations
+# Sketches illustrations
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/casemovie/Sketches.png)
 
-### Storyboard
+# Storyboard
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/casemovie/Storyboard1.png)
 
@@ -117,10 +117,10 @@ With our campaign expect innovation, we want to encourage people to go for a sui
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/casemovie/Storyboard5.png)
 
-### Illustrations
+# Illustrations
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/casemovie/Illustrations.png)
 
-### Video
+# Video
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/casemovie/casemovie.gif)
