@@ -1,11 +1,11 @@
-### Expect Innovation
+# Expect Innovation
 
 The campaign will be shared on Instagram and Facebook where people are able to navigate to the Ibon page on the Samsonite website. 
 
 Once they land on the website, they can visit the interactive web experience that makes it possible for people to have a digital journey with the Ibon suitcase.
 
 
-### Instagram
+## Instagram
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/InstaPost.jpg)
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/InstaPost2.jpg)
@@ -14,7 +14,7 @@ Once they land on the website, they can visit the interactive web experience tha
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/InstaPost5.jpg)
 
 
-### Facebook
+## Facebook
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/FbPost.jpg)
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/FbPost2.jpg)
@@ -23,16 +23,16 @@ Once they land on the website, they can visit the interactive web experience tha
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/FbPost5.jpg)
 
 
-### Mockups
+## Mockups
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/Instagram.png)
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/Facebook.png)
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/Extras.png)
 
 
-### Brainstorm
+## Brainstorm
 
-_Campaign slogan_
+### Campaign slogan
 
 * Dare to try Ibon
 * A story awaits
@@ -58,17 +58,18 @@ _Campaign slogan_
 * When busy, pack quickly
 
 
-_Existing Samsonite campaigns_
+### Existing Samsonite campaigns
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/SamsoniteCampaigns.png)
 
 
-_Interesting campaigns_
+### Interesting campaigns
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/CampaignInspo.png)
 
 
-_Trials_
+### Trials
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/SocialMedia.png)
+
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/campaign/Airport.png)
