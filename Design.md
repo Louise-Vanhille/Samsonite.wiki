@@ -1,4 +1,4 @@
-### Moodboard/Styleboard
+# Moodboard/Styleboard
 
 **Style exploration 1**
 
@@ -20,19 +20,19 @@ Styleboard
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/styleboard/Styleboard2.png)
 
-### Icons
+# Icons
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Icons.png)
 
-### 3D design
+# 3D design
 
 The software we used for the 3D design is Blender, we made renders of the still images. To create the videos we put the renders into After Effects and saved them as gifs.
 
-**Renders**
+### Renders
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/Renders.jpg)
 
-**Animations**
+### Animations
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/360_black.gif)
 
@@ -67,7 +67,7 @@ The software we used for the 3D design is Blender, we made renders of the still 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/3d/ibon_Unpacking.gif)
 
 
-### Photography
+# Photography
 
 _Ibon photoshoot in Kortrijk_
 
@@ -75,9 +75,9 @@ We did a photoshoot with our white and blue Ibon suitcases in Kortrijk. This way
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Photography.png)
 
-### Wireframes
+# Wireframes
 
-**Lo-fi wireframes**
+### Lo-fi wireframes
 
 `First wireframes`
 
@@ -102,7 +102,7 @@ We did a photoshoot with our white and blue Ibon suitcases in Kortrijk. This way
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/SecondLo-fi4.png)
 
 
-**Mid-fi wireframes**
+### Mid-fi wireframes
 
 `First wireframes`
 
@@ -122,7 +122,7 @@ We did a photoshoot with our white and blue Ibon suitcases in Kortrijk. This way
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/SecondMi-fi6.png)
 
-**Hi-fi wireframes**
+### Hi-fi wireframes
 
 `First wireframes`
 
@@ -145,7 +145,7 @@ We did a photoshoot with our white and blue Ibon suitcases in Kortrijk. This way
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/SecondHi-fi7.png)
 
 
-### Final design
+# Final design
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/finaldesign1.png)
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/finaldesign2.png)
@@ -161,12 +161,12 @@ We did a photoshoot with our white and blue Ibon suitcases in Kortrijk. This way
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/wireframes/finaldesign12.png)
 
 
-### Mockups
+# Mockups
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/MOCKUPS.jpg)
 
 
-### User testing
+# User testing
 
 On 13 December, I ran some user tests with our prototype. We would like everything to be clear and the flow to be right. It is also instructive to see where the test subjects click and how they look at everything properly. What stands out the most? And do the features come out well? Does it achieve the goal of giving good info about the case? 
 
