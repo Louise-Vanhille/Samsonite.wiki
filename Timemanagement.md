@@ -130,3 +130,5 @@ Louise
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/toggle/TogglLV_W7.png)
 
 Delphine
+
+![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/toggle/Toggl_Week7_DW.png)
