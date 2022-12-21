@@ -1,6 +1,6 @@
-### Our roles
+# Our roles
 
-**UX RESEARCH**
+### UX RESEARCH
 
 * Target audience: _Louise + Delphine_
 * Concept: _Louise + Delphine_
@@ -20,8 +20,7 @@
 * Lo-fi wireframes: _Delphine_
 * Mid-fi wireframes: _Louise_
 
-
-**DESIGN**
+### DESIGN
 
 * Moodboard: _Louise_
 * Styleboard: _Delphine_
@@ -38,17 +37,19 @@
 * Behance page: _Delphine_
 * User testing: _Louise_
 
-**EXTRAS**
+### EXTRAS
+
 * Reports feedback client and coach: _Louise_
 * Weekly reflections: _Louise + Delphine_
 * Toggl timesheets: _Louise + Delphine_
 * GitHub projects: _Louise + Delphine_
 * GitHub wiki: _Louise + Delphine_
+* Presentations: _Delphine_
 
-### Toggl overview
+# Toggl overview
 Here is an overview of Toggl.
 
-`Week 1`
+### Week 1
 
 **Monday 7 - Sunday 13 November**
 
@@ -60,7 +61,7 @@ Delphine
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/toggle/Toggl_Week1_DW.png)
 
-`Week 2`
+### Week 2
 
 **Monday 14 - Sunday 20 November**
 
@@ -72,7 +73,7 @@ Delphine
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/toggle/Toggl_Week2_DW.png)
 
-`Week 3`
+### Week 3
 
 **Monday 21 - Sunday 27 November**
 
@@ -84,6 +85,8 @@ Delphine
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/toggle/Toggl_Week3_DW.png)
 
+### Week 4
+
 **Monday 28 - Sunday 4 December**
 
 Louise
@@ -93,6 +96,8 @@ Louise
 Delphine
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/toggle/Toggl_Week4_DW.png)
+
+### Week 5
 
 **Monday 5 - Sunday 11 December**
 
@@ -104,6 +109,8 @@ Delphine
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/toggle/Toggl_Week5_DW.png)
 
+### Week 6
+
 **Monday 12 - Sunday 18 December**
 
 Louise 
@@ -113,3 +120,11 @@ Louise
 Delphine
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/toggle/Toggl_Week6_DW.png)
+
+### Week 7
+
+**Monday 19 - Wednesday 21 December**
+
+Louise
+
+Delphine
