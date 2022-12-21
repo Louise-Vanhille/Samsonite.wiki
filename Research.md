@@ -1,15 +1,15 @@
-### Research product
+# Research product
 We have done a lot of searching for what the product can do. The videos are a great help. It's all much clearer when you see what the features are. What was also interesting was the reviews. Online they were hard to find though, but the Wallmart and Bestbuy websites have a lot of reviews with pictures. This gave us really honest opinions. There are also many newspaper articles about the suitcase.
 
-**Articles**
+### Articles
 
-Krantenartikel Ibon (De Tijd):
+Newspaper article Ibon (De Tijd):
 * https://www.tijd.be/ondernemen/toerisme/belgen-ontwerpen-reiskoffer-van-de-toekomst/10356556.html
 
-Krantenartikel Ibon (HLN):
+Newspaper article Ibon (HLN):
 * https://www.hln.be/reizen/we-reizen-anders-dus-komt-samsonite-met-koffer-van-de-toekomst-de-handigste-valies-opent-vooraan~af70d068/
 
-Magazine Ibon artikel:
+Magazine Ibon article:
 * https://medialibrary.uantwerpen.be/online/magazine/MUA43/14/
 
 Why would you choose for Samsonite?:
@@ -33,7 +33,7 @@ Review of Samsonite brand:
 Design Achilles:
 * https://www.achilles.be/case/ibon-innovative-suitcase/
 
-Uitvinder Ibon:
+Inventor Ibon:
 * https://be.linkedin.com/posts/erik-sijmons-b7919414_design-travel-innovation-activity-6885197895600025600-RWu3?trk=public_profile_like_view
 
 History of Samsonite:
@@ -52,7 +52,7 @@ Questions people ask about Samsonite:
 * https://answerthepublic.com/research/on/samsonite
 
 
-**Reviews Ibon**
+### Reviews Ibon
 
 Samsonite USA website:
 https://shop.samsonite.com/luggage/checked-luggage/ibon-large-spinner/134382XXXX.html?dwvar_134382XXXX_color=1343821247&cgidmaster=
@@ -66,7 +66,7 @@ https://www.walmart.ca/en/ip/Samsonite-IBON-28-5-Hard-Side-Luggage-Black/PRD4VOH
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Reviews.png)
 
 
-**Videos Ibon + Samsonite**
+### Videos Ibon + Samsonite
 
 Ibon product video:
 https://www.youtube.com/watch?v=EXmXsDVFznM
@@ -86,10 +86,10 @@ https://www.youtube.com/watch?v=NJhQuennCHE
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/Videos.png)
 
 
-### Research client
+# Research client
 Samsonite is known for its premium products, but we wanted to dig a little deeper about the brand. Why do people buy Samsonite items over other brands. And what does the competition look like? We also read some papers on the Samsonite company and on traveller behaviour.
 
-**Competition analysis**
+### Competition analysis
 
 _Delsey_
 * It offers some great innovations.
@@ -116,7 +116,7 @@ _SwissGear_
 * Great suitcase being affordable, durable and lightweight.
 
 
-**Papers**
+### Papers
 
 Consumer response to innovative products:
 * https://edepot.wur.nl/121564
@@ -146,10 +146,10 @@ How to Choose Luggage, Packs and Bags:
 * https://www.rei.com/learn/expert-advice/luggage-packs.html
 
 
-### Target audience
+# Target audience
 After performing surveys and observations we came to the conclusion that the suitcase is for travellers who frequently go on 1-2 weeks trips and want a durable suitcase that they can easily carry around during the transport to their travel destination. These travellers are open to innovation and are willing to pay for better quality and service.
 
-**Brainstorm target audience**
+### Brainstorm target audience
 
 We thought about who would buy this case. Travellers who go on holiday often was an obvious choice. It is also necessary for the suitcase to be sturdy and durable for these travellers. They go by all kinds of means of transport by now. And it is also convenient that the suitcases are easy to use.
 
@@ -334,13 +334,13 @@ During this day I also visited Inno Sint-Niklaas and A.S.Adventure Sint-Niklaas 
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/observations/TimsSintNiklaas.png)
 
-### Product user testing
+# Product user testing
 
-`Questions`
+### Questions
 
 We would like to ask some people for their initial opinions on the case. We would also like to know what they think of the features. It is a suitcase that does not look like a standard suitcase. This might make them more critical or curious. In user testing, there are three types of questions. Before, during and after the demonstration. During the demonstration, they will open the case themselves, pack it and use the dividers. Afterwards, they can use the handles and see how the case rolls. At the end, we want to know if they will buy and recommend the suitcase. It will be interesting to see how people experience the suitcase. 
 
-_Before testing_
+**Before testing**
 
 1. How old are you?
 2. What gender are you?
@@ -351,7 +351,7 @@ _Before testing_
 7. Any functions you find important?
 8. Do you know Samsonite?
 
-_During testing_
+**During testing**
 
 9. What is your first impression of the suitcase?
 10. Do you like the design?
@@ -359,7 +359,7 @@ _During testing_
 12. Try using the different handles. Is it easier to carry? Why (not)?
 13. Do you like the size? Should it be bigger/smaller? Why (not)?
 
-_After testing_
+**After testing**
 
 14. What do you think of the suitcase? 
 15. Do you like the functions?
@@ -371,9 +371,9 @@ _After testing_
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/UserTesting_product.png)
 
-`Thematic analysis`
+### Thematic analysis
 
-_Surveys_
+**Surveys**
 
 * The packing system feels natural.
 * Easy to adapt to the new lock system.
@@ -400,7 +400,7 @@ We put our surveys online on travel forums and Facebook groups. We got a lot of 
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/research/ThematicAnalysisSurveys5.png)
 
-_Observations_
+**Observations**
 
 * Place in the shop
 * Looks different than other cases
@@ -412,7 +412,7 @@ The observations revealed an important problem. There is not always enough space
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/research/ThematicAnalysisObservations.png)
 
-_User testing_
+**User testing**
 
 Before testing
 
@@ -450,12 +450,11 @@ After testing, it became clear that the functionalities of the suitcase are fant
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/research/EmpathyMaps.png)
 
-
 ### User journeys
 
 ![](https://github.com/Louise-Vanhille/Samsonite/blob/main/wiki_img/research/UserJourneys.png)
 
-### Thematic analysis
+# Thematic analysis
 
 9 themes were formed by using axial coding. Using these themes, 3 new core clusters were created. For these 3 core clusters, further investigation has therefore been carried out.
 
@@ -474,7 +473,7 @@ _3. KNOWLEDGE_
 * Need to try it
 * Lack of reviews
 
-### Insights
+# Insights
 
 _Survey Ibon users_
 
@@ -507,7 +506,7 @@ NECESSARY TO ADAPT TO A NEW SUITCASE.
 DECISIONS RELY ON THE OPINION OF OTHERS.
 * Our third core cluster 'knowledge' has shown us that people rely on other customers opinions when making decisions, if not many reviews are shared it's hard to tell if the suitcase is worth purchasing.
 
-### Design principles
+# Design principles
 
 _Based on Ibon suitcase insights_
 
